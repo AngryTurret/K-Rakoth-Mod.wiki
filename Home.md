@@ -1,4 +1,4 @@
-# Welcome to the K'Rakoths Mod wiki!
+# Welcome to the K'Rakoth Mod wiki!
 
 **K'Rakoths, the Lords of the Cosmos** (also known as the **K'Rakoth Mod**) is a Starbound mod which adds content focused on K'Rakoths, a mysterious elder race that existed alongside the Ancients. Even though they are believed to be exinct, their remnants can be found anywhere in the galaxy, ranging from randomly generated dungeons to a whole new planet type.
 
