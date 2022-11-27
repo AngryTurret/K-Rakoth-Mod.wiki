@@ -26,5 +26,5 @@ While technically optional, these patches provide better experience when playing
 * **Many Tabs Patch (by jss2a98aj)** - adds a separate tab for translated K'Rakoth codex entries.
 * **Maple32 Patch**
 * **MYSTIC MIRROR Patch (by Armok)** - Adds two new sandboxes to the Mystic Mirror, based on both planets from the K'Rakoth Mod.
-* **Project Ancient Cosmos (made in collaboration with Pixelflame)**
+* **Project Ancient Cosmos Patch (made in collaboration with Pixelflame)**
 * **Project Redemption Patch (made in collaboration with Armok)**
