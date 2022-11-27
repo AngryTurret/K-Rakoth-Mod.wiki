@@ -42,6 +42,17 @@ These monsters cannot be captured and are limited to dungeons or specific mini-b
 | Shapeless Warlock | Noolith Birthplace mini-biome, Lunar Craters mini-biome, rare Lunar microdungeons | Hardened Carapace, Crystal Erchius Fuel, Crystal, Shapeless Prism |
 | Shapeless Specter (upcoming) | Spawned by Shapeless Warlocks on death | Crystal Erchius Fuel, Phase Matter, Erchius Crystal |
 
+
+### Space Monsters (upcoming)
+Space monsters are exclusive to space encounters. Intended to be fought by using a player mech, they are not capturable.
+
+| Name | Spawns in | Drop |
+| ------------- | ------------- | ------------- |
+| Amberoid | Space encounters | Hardened Carapace, Amber, Fossilized Insects |
+| Devout Trifangle | Glitch Devout space encounters | Stick of RAM, Silicon Board, Copper Wire |
+| Elder Space Mine | K'Rakothan space encounters | Chthonic Scraps, Elder Tech |
+| Eldurret | K'Rakothan space encounters | Chthonic Scraps, Elder Tech |
+
 # Critters (upcoming)
 Critters are small, harmless creatures who drop no items on death. They only really exist to be cute and to make biomes feel more alive.
 
