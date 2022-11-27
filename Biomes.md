@@ -49,7 +49,7 @@ These mini-biomes usually have a surface counterpart and spawn in most undergrou
 | **Irradiated Roots** (upcoming) | Any vanilla cave biome | Middle |
 | **Deep Necropolis** | Any vanilla cave biome | Deep |
 | **Noolith Birthplace** | Any vanilla cave biome | Deep |
-| **Flattened Hulls** | Any vanilla cave biome | Deep |
+| **Flattened Hulls** (upcoming) | Any vanilla cave biome | Deep |
 | **Chthonic Megacomplex** | Any Humid Underground | Shallow |
 | **Rotten Sanctum** (upcoming) | Any Humid Underground | Shallow |
 | **Cryonic Vents** (upcoming) | Any Humid Underground | Shallow |
