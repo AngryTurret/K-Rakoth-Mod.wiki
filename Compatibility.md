@@ -1,0 +1,30 @@
+Since the K'Rakoth Mod does not alter nor add any code-heavy mechanics, it is compatible with the majority of other mods. In case some severe incompatibilities are discovered, they will be listed on this page as soon as possible.
+
+# Built-In Support
+The K'Rakoth Mod has native compatibility with the following mods:
+* **More Planet Info** - all dungeons added by the K'Rakoth Mod are displayed with unique icons.
+* **New Printers** - relevant K'Rakoth tiles, organic items, and Ancient objects can be found in this mod's printers.
+* **nuggubs' Mega Mod** - enables the Relic Seeker Shipping Container which can be bought at the Multiverse Goods.
+* **Prop Pack (FU/standalone versions)** - enables certain objects, such as background variants of many of the K'Rakoth Mod's doors, a new potted plant, a flag pole for the Relic Seekers, unsmashable versions of some of the K'Rakoth Mod's smashables, and even a new addition to the monstrous furniture set.
+* **Tabula Rasa** - many items from the K'Rakoth Mod can be found within the Tabula Rasa.
+* **TrueSpace** - Ashy planets spawn as either warm or hot planets while Boiling planets can only spawn as hot planets.
+* **Universal Uncrafter** - some items (including the Relic Exchange rewards, Vault Raider's loot, etc.) are **restricted** from being uncrafted using the Universal Uncrafter. This is mostly done for logical reasons.
+* **unseal trading crates** - integration for this mod's method of crate unpacking as well as allowing for it to use the K'Rakoth Mod's crates.
+* **Enhanced Storage (upcoming)** - thanks to Silver Sokolova's help, the K'Rakoth Mod will be compatible with this mod in the future. At the moment both mods _can_ be used together but the K'Rakoth crates don't receive new functions added by the Enhanced Storage mod yet.
+
+### Built-In Support in Other Mods
+* **Corporate Expansion** - General Munitions Co. military bases spawn on Ashy planets.
+* **Detailed Ship Encounters** - alters the Relic Seeker Ship's description.
+* **Frackin' Stations Interface** - applies the new interface to the K'Rakoth crafting stations.
+
+# Mods with Integration Patches
+While technically optional, these patches provide better experience when playing with both the K'Rakoth Mod and one or several of the following mods:
+* **Arcana Patch**
+* **Elithian Races Patch (upcoming)** - not released yet.
+* **Extended Story Patch**
+* **Frackin' Universe Addon**
+* **Many Tabs Patch (by jss2a98aj)** - adds a separate tab for translated K'Rakoth codex entries.
+* **Maple32 Patch**
+* **MYSTIC MIRROR Patch (by Armok)** - Adds two new sandboxes to the Mystic Mirror, based on both planets from the K'Rakoth Mod.
+* **Project Ancient Cosmos (made in collaboration with Pixelflame)**
+* **Project Redemption Patch (made in collaboration with Armok)**
