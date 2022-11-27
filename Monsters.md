@@ -14,7 +14,7 @@ These monsters can be naturally encountered in various biomes. As a rule, they a
 | Trictooth (Hungry Trictus) | Hunger Grove mini-biome | Living Root, Traproot, Stone Bas-Relief Pieces |
 | Xenoprobe | Ship Graveyard mini-biome, Asteroid biome | Stick of RAM, Salvaged Armor Plate, Salvaged Actuator, Salvaged Power Coupling, Salvaged Thruster Nozzle |
 
-### Rare forms
+### Rare Forms
 Almost all of the aforementioned monsters can be replaced with their rare forms.
 | Name | Element |
 | ------------- | ------------- |
