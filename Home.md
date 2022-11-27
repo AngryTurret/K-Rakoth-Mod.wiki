@@ -1,0 +1,39 @@
+# Welcome to the K'Rakoths Mod wiki!
+
+**K'Rakoths, the Lords of the Cosmos** (also known as the **K'Rakoth Mod**) is a Starbound mod which adds content focused on K'Rakoths, a mysterious elder race that existed alongside the Ancients. Even though they are believed to be exinct, their remnants can be found anywhere in the galaxy, ranging from randomly generated dungeons to a whole new planet type.
+
+This mod also introduces many new mini-biomes, monsters, furniture sets, collectibles and new NPC factions, both friendly and hostile ones.
+
+Please note that this page is heavily WIP and it will be gradually improved.
+
+## Navigation
+### Exploration
+* Planets
+  * ![atprk_ashworld](https://user-images.githubusercontent.com/100763026/204129908-202038b3-8e93-45da-b802-2acf96238e10.png) Ashy
+  * ![atprk_boilingocean](https://user-images.githubusercontent.com/100763026/204129926-8f51ba24-742f-4dc5-b4be-9b2a0f1d9bc9.png) Boiling
+* Biomes
+  * ![atprk_boilingoceanplant5icon](https://user-images.githubusercontent.com/100763026/204130126-9e6aa3c2-8d63-4ec3-8db8-8f86059b52e4.png) Natural
+  * ![atprk_experimentalterraformingicon](https://user-images.githubusercontent.com/100763026/204130105-f79358b4-5c86-4bec-871b-ce6ffddde9fa.png) Player-Made
+* Dungeons
+* Monsters
+* NPCs
+  * ![atprk_relicseekerlibraicon](https://user-images.githubusercontent.com/100763026/204130406-7672fbfa-ea87-4eb2-ac15-3fb127523908.png) Quest NPCs
+
+### Items
+* Crafting
+  * ![atprk_reconstructiontableicon](https://user-images.githubusercontent.com/100763026/204130020-610db983-cc6c-496d-8a1b-6f1ce7e5b5ba.png) Crafting Stations
+  * ![atprk_chthonicscraps](https://user-images.githubusercontent.com/100763026/204129997-b7af8b5b-2abb-4feb-a6bc-f30b415f35d8.png) Materials
+* Collectibles
+  * ![atprk_krakothtextbeta](https://user-images.githubusercontent.com/100763026/204129978-b2fc5107-5d52-4874-9398-aaaf11c457c3.png) Codices
+  * ![atprk_lunarcrustoiseaf](https://user-images.githubusercontent.com/100763026/204130258-79425130-1fef-454d-9996-5e02861ae45b.png) Action Figures
+  * ![atprk_seatrenchstar1icon](https://user-images.githubusercontent.com/100763026/204130275-d3d3cdb4-1d77-492e-be87-b39b5e6a8ff3.png) Fish
+  * ![atprk_fenronfossil1icon](https://user-images.githubusercontent.com/100763026/204130239-db25cb0d-9414-40e3-a784-3943fd2fdb87.png)
+Fossils
+  * ![atprk_venusbite](https://user-images.githubusercontent.com/100763026/204130228-4d5825dd-d4c8-43cd-8e64-39b6fc9f83f6.png) Food
+
+### Lore
+* Races
+  * K'Rakoths
+  * Fenrons
+  * Nooliths
+  * Annelisks
