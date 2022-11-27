@@ -4,9 +4,9 @@ The K'Rakoth Mod features many new biomes.
 These biomes are either the ones that define the type of a planet or otherwise compliment it.
 | Name | Planet | Layer |
 | ------------- | ------------- | ------------- |
-| Ashy | ![atprk_ashworld](https://user-images.githubusercontent.com/100763026/204132084-aa740b20-80ab-468b-8e6a-301d4fbf9619.png) Ashy | Surface |
+| Ashy | ![atprk_ashworld](https://user-images.githubusercontent.com/100763026/204132084-aa740b20-80ab-468b-8e6a-301d4fbf9619.png) Ashy (main biome), ![volcanic](https://user-images.githubusercontent.com/100763026/204133979-0febc82a-d879-4f0d-a7fc-5c200e9ce80b.png) Volcanic | Surface |
 | Ashy Lakes | ![atprk_ashworld](https://user-images.githubusercontent.com/100763026/204132084-aa740b20-80ab-468b-8e6a-301d4fbf9619.png) Ashy | Surface |
-| Boiling Ocean | ![atprk_boilingocean](https://user-images.githubusercontent.com/100763026/204132071-ea5a7bb5-ab34-41da-a3ad-5f55569eccf8.png) Boiling | Surface |
+| Boiling Ocean | ![atprk_boilingocean](https://user-images.githubusercontent.com/100763026/204132071-ea5a7bb5-ab34-41da-a3ad-5f55569eccf8.png) Boiling (main biome) | Surface |
 | Boiling Ocean Floor | ![atprk_boilingocean](https://user-images.githubusercontent.com/100763026/204132071-ea5a7bb5-ab34-41da-a3ad-5f55569eccf8.png) Boiling | Subsurface |
 
 ### Underground Biomes
@@ -16,6 +16,13 @@ These biomes start spawning below the surface level of a planet.
 | Humid Underground 1 | ![atprk_boilingocean](https://user-images.githubusercontent.com/100763026/204132071-ea5a7bb5-ab34-41da-a3ad-5f55569eccf8.png) Boiling | Shallow |
 | Humid Underground 2 | ![atprk_boilingocean](https://user-images.githubusercontent.com/100763026/204132071-ea5a7bb5-ab34-41da-a3ad-5f55569eccf8.png) Boiling | Shallow |
 | Humid Underground 3 | ![atprk_boilingocean](https://user-images.githubusercontent.com/100763026/204132071-ea5a7bb5-ab34-41da-a3ad-5f55569eccf8.png) Boiling | Shallow |
+
+### Orbital Biomes
+Boiling planets feature two unique orbital biomes. Both of them have a chance to replace the vanilla Asteroid biome.
+| Name | Planet | Layer |
+| ------------- | ------------- | ------------- |
+| Kessler Field | ![atprk_boilingocean](https://user-images.githubusercontent.com/100763026/204132071-ea5a7bb5-ab34-41da-a3ad-5f55569eccf8.png) Boiling | Space |
+| Shattered Shield | ![atprk_boilingocean](https://user-images.githubusercontent.com/100763026/204132071-ea5a7bb5-ab34-41da-a3ad-5f55569eccf8.png) Boiling | Space |
 
 # Mini-Biomes
 Barring terraforming, these biomes can only spawn within one of the major biomes.
