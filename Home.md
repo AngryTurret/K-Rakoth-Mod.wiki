@@ -37,3 +37,7 @@ Fossils
   * Fenrons
   * Nooliths
   * Annelisks
+
+### Miscellaneous
+* Compatibility
+* Steam Workshop Page
