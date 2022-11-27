@@ -29,10 +29,10 @@ Barring terraforming, these biomes can only spawn within one of the major biomes
 | Name | Parent biome | Layer |
 | ------------- | ------------- | ------------- |
 | Amber | Ashy | Surface |
-| Ancient Necropolis | Midnight | Surface |
 | Forgotten Mountains | Ashy | Surface |
 | Radiotrophic | Alien | Surface |
 | Hunger Grove | Jungle | Surface |
+| Ancient Necropolis | Midnight | Surface |
 | Glaciovolcanic | Tundra | Surface |
 | Polluted | Scorched | Surface |
 | Ship Graveyard | Scorched | Surface |
