@@ -24,7 +24,7 @@ Please note that this page is heavily WIP and it will be gradually improved.
   * ![atprk_reconstructiontableicon](https://user-images.githubusercontent.com/100763026/204130020-610db983-cc6c-496d-8a1b-6f1ce7e5b5ba.png) Crafting Stations
   * ![atprk_chthonicscraps](https://user-images.githubusercontent.com/100763026/204129997-b7af8b5b-2abb-4feb-a6bc-f30b415f35d8.png) Materials
 * Collectibles
-  * ![atprk_krakothtextbeta](https://user-images.githubusercontent.com/100763026/204129978-b2fc5107-5d52-4874-9398-aaaf11c457c3.png) Codices
+  * ![atprk_krakothtextbeta](https://user-images.githubusercontent.com/100763026/204129978-b2fc5107-5d52-4874-9398-aaaf11c457c3.png) [Codices](https://github.com/AngryTurret/K-Rakoth-Mod/wiki/Codices)
   * ![atprk_lunarcrustoiseaf](https://user-images.githubusercontent.com/100763026/204130258-79425130-1fef-454d-9996-5e02861ae45b.png) Action Figures
   * ![atprk_seatrenchstar1icon](https://user-images.githubusercontent.com/100763026/204130275-d3d3cdb4-1d77-492e-be87-b39b5e6a8ff3.png) Fish
   * ![atprk_fenronfossil1icon](https://user-images.githubusercontent.com/100763026/204130239-db25cb0d-9414-40e3-a784-3943fd2fdb87.png)
