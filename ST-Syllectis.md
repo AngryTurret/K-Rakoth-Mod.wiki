@@ -31,6 +31,8 @@ She currently offers 1 new quest (2 if certain patches are installed):
 Completing her first quest gives access to the Vault Raider's Stash where players can buy assorted Ancient-themed traps and items using ![essence](https://user-images.githubusercontent.com/100763026/205487508-b1d0a1d4-0fd5-4503-9996-9a7d927d54e3.png) Ancient Essence.
 
 # Shops and Crafting Stations
+Similar to the common Relic Seeker Ships, the ST Syllectis features both ![atprk_relicexchangeicon](https://user-images.githubusercontent.com/100763026/205488820-25c11df4-329f-4ddf-ae8f-e41ac75136db.png) Relic Exchange and the ![atprk_reconstructiontableicon](https://user-images.githubusercontent.com/100763026/205487246-92ffd15c-7459-4e31-94f7-354d00cf82ab.png) Reconstruction Table. Additionally, there are a few unique crafting stations and shops not found anywhere else.
+
 ### Star Cartographer
 ![atprk_starcartographericon](https://user-images.githubusercontent.com/100763026/205487990-ea489bb9-d098-4fba-9c82-780adcd0c20c.png) Starklance the Star Cartographer is a vendor NPC found on the captain's deck. He sells a large variety of decorative planet pins, and the more players explore the galaxy, the more new pins he offers.
 
