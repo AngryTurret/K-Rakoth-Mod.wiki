@@ -2,37 +2,54 @@
 
 # Quest NPCs
 ### Libra Eclipse
-Libra Eclipse is the current leader of the Relic Seekers and the main quest giver of the K'Rakoth Mod. In a manner similar to Koichi, she requires players' help to find unique relics left behind by the K'Rakothan civilization.
+![atprk_relicseekerlibraicon](https://user-images.githubusercontent.com/100763026/205487314-0c95d445-813d-4c74-b3bc-a0d0fd7d1959.png) Libra Eclipse is the current leader of the Relic Seekers and the main quest giver of the K'Rakoth Mod. In a manner similar to Koichi, she requires players' help to find unique relics left behind by the K'Rakothan civilization. Some of those relics have to be restored using the ![atprk_reconstructiontableicon](https://user-images.githubusercontent.com/100763026/205487246-92ffd15c-7459-4e31-94f7-354d00cf82ab.png) Reconstruction Table before giving them to Libra.
 
 She currently offers 5 quests:
-* Eternal Devotion
-* Fourty-Eight
-* Ri'shaan's Gaze
-* Ancient Science
-* Ruler of the Ocean
+* Eternal Devotion - find the ![atprk_glitcharmoricon](https://user-images.githubusercontent.com/100763026/205487037-052c0f96-ed43-4ac7-849b-6eb611d5222e.png) Elder Armor Stand.
+* Fourty-Eight - find and restore the ![atprk_apextestgunfixedicon](https://user-images.githubusercontent.com/100763026/205487111-63f56cd4-81a4-43eb-b097-09f1894595db.png) Reverse-Engineered Cannon.
+* Ri'shaan's Gaze - find the ![atprk-gildedemblemlargeicon](https://user-images.githubusercontent.com/100763026/205487141-ff9490d9-ff1a-4f1e-b645-f186731e036b.png) Large Gilded Eye Emblem.
+* Ancient Science - find and restore the ![atprk-eldritchterraformerframefixedicon](https://user-images.githubusercontent.com/100763026/205487160-74f1e76c-84e6-4447-80bb-db22639dbd68.png) Deactivated Terraformer.
+* Ruler of the Ocean - find the ![atprk-krakothrulerstatueicon](https://user-images.githubusercontent.com/100763026/205487177-db3d52fb-93ff-4109-b4b2-691e1382c62b.png) Eldritch Ruler Statue (currently found anywhere in the Boiling Ocean Floor biome).
 
 ### Colt
-Colt is a self-appointed theologian who wishes to learn more about Ri'shaan, a mysterious K'Rakothan deity. He can be found on the top floor of the second wagon, standing in a dark room with a golden statue.
+![atprk_relicseekercolticon](https://user-images.githubusercontent.com/100763026/205487290-1ec8e58f-a1c0-467c-aaad-3ee97364bf06.png) Colt is a self-appointed theologian who wishes to learn more about Ri'shaan, a mysterious K'Rakothan deity. He can be found on the top floor of the first wagon, standing in a dark room with a golden statue.
 
 He currently offers 3 new quests:
-* Forgotten Gods - scan the objects found in the Church of Rishaan dungeon.
-* Manuscripts of the Old - find the K'Rakoth Codex Tau and the K'Rakoth Codex Upsilon. Please note that their translated versions will **not** be accepted by Colt.
-* From Beyond the Ark - collect 10 Tentacle Cluster blocks.
+* Forgotten Gods - scan objects found in the Church of Rishaan dungeon.
+* Manuscripts of the Old - find the ![atprk_krakothtexttau](https://user-images.githubusercontent.com/100763026/205487374-58ae72ff-c25e-4ca0-abb3-c8578a6e9656.png) K'Rakoth Codex Tau and the ![atprk_krakothtextupsilon](https://user-images.githubusercontent.com/100763026/205487366-be9c02c1-8347-4bf8-89ca-91e04a33ccf5.png) K'Rakoth Codex Upsilon. Please note that their translated versions will **not** be accepted by Colt.
+* From Beyond the Ark - collect 10 ![tentacleblock](https://user-images.githubusercontent.com/100763026/205487409-9b4ddb7a-1970-46d9-8c67-75e618103ede.png) Tentacle Cluster blocks.
 
 The future updates should eventually extend Colt's questline and culminate in a new mission.
 
 ### Vault Raider
-Jade the Vault Raider is a Deadbeat NPC who spawns after completing 5 Libra's requests. She can be found in the last wagon, standing right under the Deactivated Terraformer. While her exact rank among the Relic Seekers is unclear, she explores the Ancient ruins and challenges players to enter any Ancient Vault.
+![atprk_vaultraidericon](https://user-images.githubusercontent.com/100763026/205487333-1f59f0c9-a2b7-41ab-b0e2-4ec879ce2d2a.png) Jade the Vault Raider is a Deadbeat NPC who spawns after completing 5 Libra's requests. She can be found in the last wagon, standing right under the Deactivated Terraformer. While her exact rank among the Relic Seekers is unclear, she explores the Ancient ruins and challenges players to enter any Ancient Vault.
 
 She currently offers 1 new quest (2 if certain patches are installed):
-* Raiders of the Lost Ark - clear the Ancient Vault, then scan the Terraforge and the Weapon Upgrade Anvil.
+* Raiders of the Lost Ark - clear the Ancient Vault, then scan the ![icon](https://user-images.githubusercontent.com/100763026/205487471-196811ab-5b3d-485c-8938-d86e6aaab5e6.png) Terraforge and the ![icon](https://user-images.githubusercontent.com/100763026/205487450-9f6a9fd2-1b8a-40a7-b809-f848c57b5f63.png) Weapon Upgrade Anvil.
 * Like a Boss (requires Extended Story Patch) - collect 5 Ancient Fragments.
 
-Completing her first quest gives access to the Vault Raider's Stash where players can buy assorted Ancient-themed traps and items using Ancient Essence.
+Completing her first quest gives access to the Vault Raider's Stash where players can buy assorted Ancient-themed traps and items using ![essence](https://user-images.githubusercontent.com/100763026/205487508-b1d0a1d4-0fd5-4503-9996-9a7d927d54e3.png) Ancient Essence.
 
 # Shops and Crafting Stations
 ### Star Cartographer
+![atprk_starcartographericon](https://user-images.githubusercontent.com/100763026/205487990-ea489bb9-d098-4fba-9c82-780adcd0c20c.png) Starklance the Star Cartographer is a vendor NPC found on the captain's deck. He sells a large variety of decorative planet pins, and the more players explore the galaxy, the more new pins he offers.
+
+Planet pins are available in the following order:
+* Initially players can only buy Lush and Lunar pins.
+* Completing Find Clues to Locate the Floran Artifact quest unlocks Desert, Forest and Barren pins.
+* Completing Eternal Devotion quest unclocks the Ashy pin.
+* Completing Find Clues to Locate the Hylotl Artifact quest unlocks Savannah, Oceanic and Snowy pins.
+* Completing Find Clues to Locate the Avian Artifact unlocks Alien, Jungle and Toxic pins.
+* Completing Find Clues to Locate the Apex Artifact unlocks Arctic, Tundra and Midnight pins.
+* Completing Ruler of the Ocean quest unlocks the Boiling Pin.
+* Completing Find Clues to Locate the Glitch Artifact unlocks Volcanic, Scorched and Lava pins.
+
+Integration patches for mods that add new planet types usually add even more pins to the vendor's pool.
+
+In the future updates, the Star Cartorapher will also comment on each planet pin obtained from him. His comments will count as tutorial messages and therefore can be disabled if needed.
 
 ### Crate Unpacker
+![atprk_crateunpackericon](https://user-images.githubusercontent.com/100763026/205488254-1d9b334c-aaa1-43d0-b6ac-c0007c37c8dd.png) The Crate Unpacker is a Penguin merchant found in the second wagon, on the left from the ![mechcraftingtableicon](https://user-images.githubusercontent.com/100763026/205488293-c3d33812-882b-4b20-940c-889ef67b555b.png) Mech Part Crafting Table. This merchant can take any trade goods crate and unpack its contents, granting some loot depending on the type of a crate and players' luck. Unpacking each crate costs 1 ![dubloon](https://user-images.githubusercontent.com/100763026/205488389-7630acc3-9ad9-4aac-9985-661de22b0c78.png) Dubloon.
 
 ### Artifact Recycler
+![atprk_artifactrecyclericon](https://user-images.githubusercontent.com/100763026/205488460-24bf32e0-f975-4043-825b-51d225513407.png) The Artifact Recycler is a simple crafting station that can be seen right next to the main teleporter. Initially it is turned off but completing 4 Libra's requests enables it. This station functions similar to the Refinery but instead of ores and bars it recycles rare crafting materials introduced by the K'Rakoth mod.
