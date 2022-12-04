@@ -35,4 +35,4 @@ Completing her first quest gives access to the Vault Raider's Stash where player
 
 ### Crate Unpacker
 
-### Arifact Recycler
+### Artifact Recycler
