@@ -55,7 +55,7 @@ These mini-biomes usually have a surface counterpart and spawn in most undergrou
 | **Cryonic Vents** (upcoming) | Any Humid Underground | Shallow |
 
 # Experimental Biomes
-Experimental biomes is a designation given to mini-biomes that can only be encountered by using microformers crafted at the EM Station. Most of them are either hybrids of the existing mini-biomes or are inspired by some of the major biomes that have no corresponding terraformers.
+Experimental biomes is a designation given to mini-biomes that can only be encountered by using microformers crafted at the ![atprk_experimentalterraformingicon](https://user-images.githubusercontent.com/100763026/204130105-f79358b4-5c86-4bec-871b-ce6ffddde9fa.png) EM Station. Most of them are either hybrids of the existing mini-biomes or are inspired by some of the major biomes that have no corresponding terraformers.
 | Name | Microformer |
 | ------------- | ------------- |
 | **Biomass** | ![microformericon](https://user-images.githubusercontent.com/100763026/204133464-4656cd95-910a-4314-b9aa-b2dea1e0abc0.png) Biomass Microformer |
