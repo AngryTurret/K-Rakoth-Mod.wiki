@@ -9,5 +9,5 @@ The K'Rakoth Mod adds two new planet types to explore.
 If TrueSpace is installed, planets spawn differently from vanilla and are limited to specific temperature zones. That being said, their tier remains the same.
 | Name | Temperature zones |
 | ------------- | ------------- |
-| ![atprk_ashworld](https://user-images.githubusercontent.com/100763026/204138761-23770f74-3bb0-46a9-affc-0c55598871b8.png) Ashy | Warm, Hot |
-| ![atprk_boilingocean](https://user-images.githubusercontent.com/100763026/204138758-22cc31f6-79da-4ed7-aa2b-d19b02c3e7cf.png) Boiling | Hot |
+| ![atprk_ashworld](https://user-images.githubusercontent.com/100763026/204138761-23770f74-3bb0-46a9-affc-0c55598871b8.png) **Ashy** | Warm, Hot |
+| ![atprk_boilingocean](https://user-images.githubusercontent.com/100763026/204138758-22cc31f6-79da-4ed7-aa2b-d19b02c3e7cf.png) **Boiling** | Hot |
