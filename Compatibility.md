@@ -17,6 +17,26 @@ The K'Rakoth Mod has native compatibility with the following mods:
 * **Detailed Ship Encounters** - alters the Relic Seeker Ship's description.
 * **Frackin' Stations Interface** - applies the new interface to the K'Rakoth crafting stations.
 
+### NPC Interactions
+The Relic Seeker NPCs recognize multiple modded races and have a chance to comment on them. These races include:
+* Various versions of playable Penguins
+* Avikan and Centensian (Elithian Races Mod)
+* NostOS (The NostOS Race)
+* Indix (Arsenalbound - Indix Race Pack)
+* Angel (The Angels of Starbound)
+* Nebulite (The Nebulite Return)
+* Peglaci (Peglaci Rebirth)
+* Fragment of Ruin (Fragments of Ruin)
+* Shoggoth (The Shoggoth Race Mod & Friends)
+* Avali (Avali Race Mod)
+* Small Avali (SmolAvali)
+* Novali (Novali - Glowing Raptors)
+* Saturnian and Thaumoth (The Saturnians Mod)
+* Dragon (Futara's Dragon Race)
+* Pengukin (Pengukin Race)
+
+Note: even though some Frackin' Universe and Arcana races also receive unique dialog options, those are limited to the respective patches.
+
 # Mods with Integration Patches
 While technically optional, these patches provide better experience when playing with both the K'Rakoth Mod and one or several of the following mods:
 * **Arcana Patch**
