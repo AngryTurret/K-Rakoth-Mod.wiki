@@ -6,7 +6,7 @@
 
 She currently offers 5 quests:
 * Eternal Devotion - find the ![atprk_glitcharmoricon](https://user-images.githubusercontent.com/100763026/205487037-052c0f96-ed43-4ac7-849b-6eb611d5222e.png) Elder Armor Stand.
-* Fourty-Eight - find and restore the ![atprk_apextestgunfixedicon](https://user-images.githubusercontent.com/100763026/205487111-63f56cd4-81a4-43eb-b097-09f1894595db.png) Reverse-Engineered Cannon.
+* Forty-Eight - find and restore the ![atprk_apextestgunfixedicon](https://user-images.githubusercontent.com/100763026/205487111-63f56cd4-81a4-43eb-b097-09f1894595db.png) Reverse-Engineered Cannon.
 * Ri'shaan's Gaze - find the ![atprk-gildedemblemlargeicon](https://user-images.githubusercontent.com/100763026/205487141-ff9490d9-ff1a-4f1e-b645-f186731e036b.png) Large Gilded Eye Emblem.
 * Ancient Science - find and restore the ![atprk-eldritchterraformerframefixedicon](https://user-images.githubusercontent.com/100763026/205487160-74f1e76c-84e6-4447-80bb-db22639dbd68.png) Deactivated Terraformer.
 * Ruler of the Ocean - find the ![atprk-krakothrulerstatueicon](https://user-images.githubusercontent.com/100763026/205487177-db3d52fb-93ff-4109-b4b2-691e1382c62b.png) Eldritch Ruler Statue (currently found anywhere in the Boiling Ocean Floor biome).
