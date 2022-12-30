@@ -16,6 +16,7 @@ The K'Rakoth Mod has native compatibility with the following mods:
 * **Corporate Expansion** - General Munitions Co. military bases spawn on Ashy planets.
 * **Detailed Ship Encounters** - alters the Relic Seeker Ship's description.
 * **Frackin' Stations Interface** - applies the new interface to the K'Rakoth crafting stations.
+* **Novakid Codices** - the new Novakid codex is moved to the Novakid codex tab.
 
 ### NPC Interactions
 The Relic Seeker NPCs recognize multiple modded races and have a chance to comment on them. These races include:
