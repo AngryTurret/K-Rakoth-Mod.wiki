@@ -61,6 +61,22 @@ Space monsters are exclusive to space encounters. Intended to be fought by using
 | ![atprk_krakothspaceminepic](https://user-images.githubusercontent.com/100763026/230607949-8aef94ec-8cfa-4a0e-aade-69e9c3e82f39.png) **Elder Space Mine** | K'Rakothan space encounters | ![atprk_chthonicscraps](https://user-images.githubusercontent.com/100763026/204157213-1c09f91a-77c6-432a-ae84-bc9f188bc672.png) Chthonic Scraps, ![atprk_eldertech](https://user-images.githubusercontent.com/100763026/204157240-d2ea8b82-ab6f-4d08-baca-a586aab223da.png) Elder Tech |
 | **Eldurret** | K'Rakothan space encounters | ![atprk_chthonicscraps](https://user-images.githubusercontent.com/100763026/204157213-1c09f91a-77c6-432a-ae84-bc9f188bc672.png) Chthonic Scraps, ![atprk_eldertech](https://user-images.githubusercontent.com/100763026/204157240-d2ea8b82-ab6f-4d08-baca-a586aab223da.png) Elder Tech |
 
+# Fish
+Fish are a harmless monster type that spawn in liquids. Boiling planets feature 10 new fish species.
+
+| Name | Size | Rarity | Behavior | Depth | Time |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| ![atprk_fishingcththonicshrimp](https://user-images.githubusercontent.com/100763026/230614954-37ecf256-73e1-4c80-a604-93413d5c567e.png) **Chthonic Shrimp** | Small | Common | N/A | Any | Any |
+| ![atprk_fishingshallowone](https://user-images.githubusercontent.com/100763026/230614981-9a192190-8ecd-4483-b896-e80c7cb676dc.png) **Shallow One** | Small | Common | N/A | Shallow | Any |
+| ![atprk_fishingbassathoth](https://user-images.githubusercontent.com/100763026/230615027-f26bb548-b536-4932-a2d1-daaa9ce28f81.png) **Bassathoth** | Medium | Common | N/A | Deep | Any |
+| ![atprk_fishinginferneel](https://user-images.githubusercontent.com/100763026/230615076-5504f017-2589-4d02-a021-e748dd419d77.png) **Inferneel** | Small | Uncommon | N/A | Deep | Night |
+| ![atprk_fishingspectrout](https://user-images.githubusercontent.com/100763026/230615107-1ae284ac-048a-4d2d-8fa9-04dbb1ebd226.png) **Spectrout** | Medium | Uncommon | N/A | Shallow | Day |
+| ![atprk_fishingtidewarper](https://user-images.githubusercontent.com/100763026/230615143-4c354fb3-831d-418a-97bb-a6d3e0e05ccf.png) **Tide Warper** | Medium | Uncommon | N/A | Any | Day |
+| ![atprk_fishingaethersquid](https://user-images.githubusercontent.com/100763026/230615650-bfcf885d-1a27-4d01-b100-215e0168d713.png) **Aether Squid** | Large | Rare | N/A | Shallow | Day |
+| ![atprk_fishinghottongue](https://user-images.githubusercontent.com/100763026/230615183-90f97fa3-550f-4d27-9d3e-5410ef745ac0.png) **Thermal Tonguile** | Medium | Rare | N/A | Deep | Day |
+| ![atprk_fishingumbray](https://user-images.githubusercontent.com/100763026/230615659-1430b3d6-06e3-45d3-b8da-8b7cfb39a870.png) **Umbray** | Large | Rare | N/A | Deep | Night |
+| ![atprk_fishingtrokath](https://user-images.githubusercontent.com/100763026/230615667-953742ab-423f-490a-9b56-39dee09cdc83.png) **T'Rokath** | Large | Legendary | N/A | Deep | Any |
+
 # Critters (upcoming)
 Critters are small, harmless creatures who drop no items on death. They only really exist to be cute and to make biomes feel more alive.
 
