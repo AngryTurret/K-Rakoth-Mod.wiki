@@ -10,7 +10,7 @@ Outlaws are hostile NPCs who show up during randomly generated NPC quests and mu
 | **Glitch Devout** | ![glitch](https://user-images.githubusercontent.com/100763026/204140413-d0b2e0c1-b784-4b43-be11-37435d1039d0.png) Glitch | Group |
 | **Glitch Devout Diver** | ![glitch](https://user-images.githubusercontent.com/100763026/204140413-d0b2e0c1-b784-4b43-be11-37435d1039d0.png) Glitch | Group |
 | **Heavily Armored Rogue** | ![glitch](https://user-images.githubusercontent.com/100763026/204140413-d0b2e0c1-b784-4b43-be11-37435d1039d0.png) Glitch | Single |
-| **Oldschool Thugs** (upcoming) | ![human](https://user-images.githubusercontent.com/100763026/204140475-2a540366-e6b2-4eca-ace3-b663b93cc253.png) Human | Group |
+| **Oldschool Thug** (upcoming) | ![human](https://user-images.githubusercontent.com/100763026/204140475-2a540366-e6b2-4eca-ace3-b663b93cc253.png) Human | Group |
 | **Mad Collector** | ![novakid](https://user-images.githubusercontent.com/100763026/204140405-5372b6c7-005a-482d-8b0e-f4fa03a0d579.png) Novakid | Single |
 | **Lone Zealot** | ![glitch](https://user-images.githubusercontent.com/100763026/204140413-d0b2e0c1-b784-4b43-be11-37435d1039d0.png)Glitch | Single |
 | **Unicorn-Obsessed Madman** | ![human](https://user-images.githubusercontent.com/100763026/204140475-2a540366-e6b2-4eca-ace3-b663b93cc253.png) Human | Single |
