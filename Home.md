@@ -26,7 +26,7 @@ Please note that this page is heavily WIP and it will be gradually improved.
 * Collectibles
   * ![atprk_krakothtextbeta](https://user-images.githubusercontent.com/100763026/204129978-b2fc5107-5d52-4874-9398-aaaf11c457c3.png) [Codices](https://github.com/AngryTurret/K-Rakoth-Mod/wiki/Codices)
   * ![atprk_lunarcrustoiseaf](https://user-images.githubusercontent.com/100763026/204130258-79425130-1fef-454d-9996-5e02861ae45b.png) Action Figures
-  * ![atprk_seatrenchstar1icon](https://user-images.githubusercontent.com/100763026/204130275-d3d3cdb4-1d77-492e-be87-b39b5e6a8ff3.png) Fish
+  * ![atprk_seatrenchstar1icon](https://user-images.githubusercontent.com/100763026/204130275-d3d3cdb4-1d77-492e-be87-b39b5e6a8ff3.png) [Fish](https://github.com/AngryTurret/K-Rakoth-Mod/wiki/Monsters#fish)
   * ![atprk_fenronfossil1icon](https://user-images.githubusercontent.com/100763026/204130239-db25cb0d-9414-40e3-a784-3943fd2fdb87.png)
 Fossils
   * ![atprk_venusbite](https://user-images.githubusercontent.com/100763026/204130228-4d5825dd-d4c8-43cd-8e64-39b6fc9f83f6.png) Food
