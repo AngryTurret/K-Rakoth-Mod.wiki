@@ -33,7 +33,7 @@ Fossils
 
 ### Lore
 * Races
-  * K'Rakoths
+  * [K'Rakoths](https://github.com/AngryTurret/K-Rakoth-Mod/wiki/K'Rakoths)
   * Fenrons
   * Nooliths
   * Annelisks
