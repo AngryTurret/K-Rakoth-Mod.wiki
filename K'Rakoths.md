@@ -17,7 +17,7 @@ In the meantime, other planet types may feature some of their more specialized d
 Lastly, a few K'Rakothan remnants are guarded by current Starbound races: for instance, the Glitch Devout Towers have incorporated vaults made from Chthonic Alooy blocks, while the Miniknog-owned Area 48 is dedicated to researching and reverse-engineering some of the elder technologies.
 
 ### Biomes
-Sometimes K'Rakothan ruins are so vast that they may form their own new biomes. For example, any Boiling planet's orbit has a chance to feature either a Kessler Field or a Shattered Shield instead of the vanilla Asteroid biome. Moreover, the underground section of the same planet type can contain a Chthonic Megacomplex mini-biome when both types of Eldrones spawn naturally.
+Sometimes K'Rakothan ruins are so vast that they may form their own new biomes. For example, any Boiling planet's orbit has a chance to feature either a Kessler Field or a Shattered Shield instead of the vanilla Asteroid biome. Moreover, the underground section of the same planet type can contain a Chthonic Megacomplex mini-biome where both types of Eldrones spawn naturally.
 
 # Trivia
 * The K'Rakoths and their general aesthetic are loosely inspired by elder races described in H. P. Lovecraft's works, namely the Cthulhi.
