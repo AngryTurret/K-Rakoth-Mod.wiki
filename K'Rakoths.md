@@ -14,7 +14,7 @@ Most of K'Rakothan dungeons can be found on ocean-type worlds such as ![ocean](h
 
 In the meantime, other planet types may feature some of their more specialized dungeons such as Churches of Ri'shaan and Terraforming Laboratories. Since they used to have a greater significance to K'Rakothan people, they remain protected by ![atprk-krakothgeneratoricon](https://user-images.githubusercontent.com/100763026/232243043-8aefff0c-1d6f-4dba-91a3-8091ed719bf3.png) Eldritch Shield Generators that prevent player from destroying blocks. Nevertheless, these generators can be either turned off or destroyed with enough firepower.
 
-Lastly, a few K'Rakothan remnants are guarded by current Starbound races: for instance, the Glitch Devout Towers have incorporated vaults made from Chthonic Alooy blocks, while the Miniknog-owned Area 48 is dedicated to researching and reverse-engineering some of the elder technologies.
+Lastly, a few K'Rakothan remnants are guarded by current Starbound races: for instance, the Glitch Devout Towers have incorporated vaults made from Chthonic Alloy blocks, while the Miniknog-owned Area 48 is dedicated to researching and reverse-engineering some of the elder technologies.
 
 ### Biomes
 Sometimes K'Rakothan ruins are so vast that they may form their own new biomes. For example, any Boiling planet's orbit has a chance to feature either a Kessler Field or a Shattered Shield instead of the vanilla Asteroid biome. Moreover, the underground section of the same planet type can contain a Chthonic Megacomplex mini-biome where both types of Eldrones spawn naturally.
