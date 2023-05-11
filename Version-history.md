@@ -24,10 +24,10 @@ This page lists all of the public versions of the K'Rakoth mod.
 | **1.0.0** | September 17th, 2021 | The initial release of the mod |
 
 # Major Updates
-### The Darkest Depths
+### The Darkest Depths (1.1)
 
-### From the Ashes
+### From the Ashes (1.2)
 
-### Stellar Mysteries
+### Stellar Mysteries (1.3)
 
-### Stars and Waves (upcoming)
+### Stars and Waves (1.4 - upcoming)
