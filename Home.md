@@ -40,4 +40,5 @@ Fossils
 
 ### Miscellaneous
 * [Compatibility](https://github.com/AngryTurret/K-Rakoth-Mod/wiki/Compatibility)
+* [Version History](https://github.com/AngryTurret/K-Rakoth-Mod/wiki/Version-history)
 * [Steam Workshop Page](https://steamcommunity.com/workshop/filedetails/?id=2604255131)
