@@ -88,12 +88,19 @@ Critters are small, harmless creatures who drop no items on death. They only rea
 | ------------- | ------------- |
 | **Amber Ball** | Amber mini-biome |
 | **Androne Mini** | Polluted mini-biome |
+| **Baby Crawleech** | Spawned by Crawleeches |
+| **Baby Parasprite** | Parasprite Nest mini-biome |
 | **Bitey Flower** | Hunger Grove mini-biome |
+| **Crystal Fish** | Glaciovolcanic mini-biome |
 | **Drill** | Polluted mini-biome |
+| **Dung Beetle** | Spawned by Duodungs on death |
 | **Erchius Whisper** | Lunar Craters mini-biome |
 | **Fenron Scab** | Hunger Grove mini-biome |
 | **Floating Shard** | Glaciovocanic mini-biome |
 | **Meteoroll** | Ship Graveyard mini-biome, Lunar Craters mini-biome |
 | **Pale Glowing Ball** | Firefly Hive mini-biome |
+| **Pixie** | Forgotten Mountains mini-biome |
+| **Seahorse** | Boiling Ocean biome |
 | **Sea Pig** | Any Humid Underground |
 | **Tiny UFO** | Ship Graveyard mini-biome |
+| **Trifang** | Ship Graveyard mini-biome |
