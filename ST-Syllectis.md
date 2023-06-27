@@ -30,6 +30,10 @@ She currently offers 1 new quest (2 if certain patches are installed):
 
 Completing her first quest gives access to the Vault Raider's Stash where players can buy assorted Ancient-themed traps and items using ![essence](https://user-images.githubusercontent.com/100763026/205487508-b1d0a1d4-0fd5-4503-9996-9a7d927d54e3.png) Ancient Essence.
 
+### Randy (upcoming)
+![atprk_mechbotrandyicon](https://github.com/AngryTurret/K-Rakoth-Mod/assets/100763026/791d3526-d642-4b3c-9686-8810a083a193) Randy is a friendly Repairbot who can be found hanging out in the mech bay. He currently doesn't do anything (other than trying to start a conversation that doesn't go anywhere) but he will receive a few mech-related quests in the future updates.
+
+
 # Shops and Crafting Stations
 Similar to the common Relic Seeker Ships, the ST Syllectis features both ![atprk_relicexchangeicon](https://user-images.githubusercontent.com/100763026/205488820-25c11df4-329f-4ddf-ae8f-e41ac75136db.png) Relic Exchange and the ![atprk_reconstructiontableicon](https://user-images.githubusercontent.com/100763026/205487246-92ffd15c-7459-4e31-94f7-354d00cf82ab.png) Reconstruction Table. Additionally, there are a few unique crafting stations and shops not found anywhere else.
 
