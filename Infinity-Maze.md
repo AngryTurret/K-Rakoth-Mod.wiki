@@ -10,7 +10,7 @@ The Unknown Dimension is the starting section of the Infinity Maze. It features 
 The Abandoned Dimension is similar to the Unknown Dimension but replaces the platforming sections with new building challenges. The point of these challenges is to build a bridge across a large gap to reach the exit door. Sometimes you will also need to install switches to unlock indestructible doors, use blocks to redirect water towards liquid sensors, and block off flowing lava to proceed. The area you are allowed to build in is always indicated by a thick frame made from Rusty Metal and Hazard blocks.
 
 ### Forgotten Dimension
-The Forgotten Dimension replaces the building sections of the previous dimension with mech challenges. These challenges feature the Ancient counterparts of space monsters, some of which are indestructible and need to be avoided. Moreover, there are some new gameplay elements such as the Ancient Hoverball, forcefields that only let certain entities through, and large prisms that absorb the player's prjectiles and reflect them back.
+The Forgotten Dimension replaces the building sections of the previous dimension with mech challenges. These challenges feature the Ancient counterparts of space monsters, some of which are indestructible and need to be avoided. Moreover, there are some new gameplay elements such as the Ancient Hoverball, forcefields that only let certain entities through, and large prisms that absorb the player's projectiles and reflect them back.
 
 ### Safe Dimension
 As the name suggests, the Safe dimension is the only place within the Infinity Maze that does not contain any challenges. Instead it has a chance to spawn one of the three unique merchants:
