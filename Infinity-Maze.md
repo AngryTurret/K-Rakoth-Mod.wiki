@@ -1,4 +1,4 @@
-The **Infinity Maze** is a post-Ruin dungeon unlocked after finishing the Infinity and Beyond quest. It is a multidimensional labyrinth that provides a way to access vanilla and custom challenge rooms in a random order. Moreover, all of these challenge rooms feature random encounters ranging from pots of Ancient Essence to hostile NPCs and rare loot chests.
+![atprk_infinitemaze](https://user-images.githubusercontent.com/100763026/205648248-f3f601c8-5679-4bc3-b0b6-b795ac014e80.png) The **Infinity Maze** is a post-Ruin dungeon unlocked after finishing the Infinity and Beyond quest. It is a multidimensional labyrinth that provides a way to access vanilla and custom challenge rooms in a random order. Moreover, all of these challenge rooms feature random encounters ranging from pots of Ancient Essence to hostile NPCs and rare loot chests.
 
 # Dimensions
 The Infinity Maze consists of three main pocket dimensions that follow each other in a loop: once you clear a room in the final dimension, you return back to the first one and start over, this time going through different challenges. The list of available dimensions is the following:
@@ -14,9 +14,9 @@ The Forgotten Dimension replaces the building sections of the previous dimension
 
 ### Safe Dimension
 As the name suggests, the Safe dimension is the only place within the Infinity Maze that does not contain any challenges. Instead it has a chance to spawn one of the three unique merchants:
-- Jade with the alternate Vault Raider's Stash that sells placeable versions of Ancient Boosters.
-- The Mysterious Gatekeeper, a strange NPC who offers a way to bypass the Ancient Vault and access the Terraforge directly.
-- The High Gnome Palace, the residence of the Emperor of Gnomekind where a few resource-generating objects are crafted.
+- ![atprk_vaultraidericon](https://user-images.githubusercontent.com/100763026/205487333-1f59f0c9-a2b7-41ab-b0e2-4ec879ce2d2a.png) Jade with the alternate ![atprk_vaultraidershopicon](https://github.com/AngryTurret/K-Rakoth-Mod/assets/100763026/f7507e49-5f46-4272-98ab-cb56dddbffb4) Vault Raider's Stash that sells placeable versions of Ancient Boosters.
+- The ![atprk_infinitemazegatekeepericon](https://github.com/AngryTurret/K-Rakoth-Mod/assets/100763026/7c1c2004-c0b2-4f20-ba46-ff9d63c7e2de) Mysterious Gatekeeper, a strange NPC who offers a way to bypass the Ancient Vault and access the Terraforge directly.
+- The ![atprk_tinyancientpalaceicon](https://github.com/AngryTurret/K-Rakoth-Mod/assets/100763026/b7d0a30e-f76c-4a8b-95f4-d72a7e8d421a) High Gnome Palace, the residence of the Emperor of Gnomekind where a few resource-generating objects are crafted.
 
 
 A door leading to the Safe Dimension has a 1/10 chance to replace any other exit door.
