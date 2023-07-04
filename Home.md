@@ -11,6 +11,7 @@ Please note that this page is heavily WIP and it will be gradually improved.
 * [Planets](https://github.com/AngryTurret/K-Rakoth-Mod/wiki/Planets)
   * ![atprk_ashworld](https://user-images.githubusercontent.com/100763026/204129908-202038b3-8e93-45da-b802-2acf96238e10.png) Ashy
   * ![atprk_boilingocean](https://user-images.githubusercontent.com/100763026/204129926-8f51ba24-742f-4dc5-b4be-9b2a0f1d9bc9.png) Boiling
+  * ![atprk_chthonianmoon](https://github.com/AngryTurret/K-Rakoth-Mod/assets/100763026/4280bab3-e876-4f87-b27b-6a74ee3faa20) Chthonian
 * [Biomes](https://github.com/AngryTurret/K-Rakoth-Mod/wiki/Biomes)
   * ![atprk_boilingoceanplant5icon](https://user-images.githubusercontent.com/100763026/204130126-9e6aa3c2-8d63-4ec3-8db8-8f86059b52e4.png) [Natural](https://github.com/AngryTurret/K-Rakoth-Mod/wiki/Biomes#major-biomes)
   * ![atprk_experimentalterraformingicon](https://user-images.githubusercontent.com/100763026/204130105-f79358b4-5c86-4bec-871b-ce6ffddde9fa.png) [Player-Made](https://github.com/AngryTurret/K-Rakoth-Mod/wiki/Biomes#experimental-biomes)
