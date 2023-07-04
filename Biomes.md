@@ -41,8 +41,6 @@ Barring terraforming, these biomes can only spawn within one of the major biomes
 | **Glaciovolcanic** | Tundra | Surface |
 | **Polluted** | Scorched | Surface |
 | **Ship Graveyard** | Scorched | Surface |
-| **Naval Minefield** | Boiling Ocean Floor | Subsurface |
-| **Sponge** | Boiling Ocean Floor | Subsurface |
 
 ### Underground Mini-Biomes
 These mini-biomes usually have a surface counterpart and spawn in most underground biomes.
@@ -55,6 +53,8 @@ These mini-biomes usually have a surface counterpart and spawn in most undergrou
 | **Deep Necropolis** | Any vanilla cave biome | Deep |
 | **Noolith Birthplace** | Any vanilla cave biome | Deep |
 | **Flattened Hulls** | Any vanilla cave biome | Deep |
+| **Naval Minefield** | Boiling Ocean Floor | Subsurface |
+| **Sponge** | Boiling Ocean Floor | Subsurface |
 | **Chthonic Megacomplex** | Any Humid Underground | Shallow |
 | **Rotten Sanctum** | Any Humid Underground | Shallow |
 | **Cryonic Vents** | Any Humid Underground | Shallow |
