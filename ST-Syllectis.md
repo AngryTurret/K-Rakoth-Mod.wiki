@@ -9,7 +9,9 @@ She currently offers 5 quests:
 * Forty-Eight - find and restore the ![atprk_apextestgunfixedicon](https://user-images.githubusercontent.com/100763026/205487111-63f56cd4-81a4-43eb-b097-09f1894595db.png) Reverse-Engineered Cannon.
 * Ri'shaan's Gaze - find the ![atprk-gildedemblemlargeicon](https://user-images.githubusercontent.com/100763026/205487141-ff9490d9-ff1a-4f1e-b645-f186731e036b.png) Large Gilded Eye Emblem.
 * Ancient Science - find and restore the ![atprk-eldritchterraformerframefixedicon](https://user-images.githubusercontent.com/100763026/205487160-74f1e76c-84e6-4447-80bb-db22639dbd68.png) Deactivated Terraformer.
-* Ruler of the Ocean - find the ![atprk-krakothrulerstatueicon](https://user-images.githubusercontent.com/100763026/205487177-db3d52fb-93ff-4109-b4b2-691e1382c62b.png) Eldritch Ruler Statue (currently found anywhere in the Boiling Ocean Floor biome).
+* Ruler of the Ocean - find the ![atprk-krakothrulerstatueicon](https://user-images.githubusercontent.com/100763026/205487177-db3d52fb-93ff-4109-b4b2-691e1382c62b.png) Eldritch Ruler Statue.
+
+Completing all of these quests unlocks a new one-time mission, Cold Embrace.
 
 ### Colt
 ![atprk_relicseekercolticon](https://user-images.githubusercontent.com/100763026/205487290-1ec8e58f-a1c0-467c-aaad-3ee97364bf06.png) Colt is a self-appointed theologian who wishes to learn more about Ri'shaan, a mysterious K'Rakothan deity. He can be found on the top floor of the first wagon, standing in a dark room with a golden statue.
@@ -47,12 +49,13 @@ Planet pins are available in the following order:
 * Completing Find Clues to Locate the Hylotl Artifact quest unlocks Savannah, Oceanic and Snowy pins.
 * Completing Find Clues to Locate the Avian Artifact unlocks Alien, Jungle and Toxic pins.
 * Completing Find Clues to Locate the Apex Artifact unlocks Arctic, Tundra and Midnight pins.
-* Completing Ruler of the Ocean quest unlocks the Boiling Pin.
+* Completing Ruler of the Ocean quest unlocks Boiling and Chthonian pins.
 * Completing Find Clues to Locate the Glitch Artifact unlocks Volcanic, Scorched and Lava pins.
+* Having the ![atprk_betastarmap](https://github.com/AngryTurret/K-Rakoth-Mod/assets/100763026/4a3dfa9e-5275-414d-9439-3f9ffec2c116) Outdated Starmap Upgrade and giving it to Starklance unlocks Asteroid, Tentacle and Arid pins.
 
 Integration patches for mods that add new planet types usually add even more pins to the vendor's pool.
 
-In the future updates, the Star Cartorapher will also comment on each planet pin obtained from him. His comments will count as tutorial messages and therefore can be disabled if needed.
+Moreover, the Star Cartographer also comments on each new planet pin obtained from him. His comments count as tutorial messages and therefore can be disabled if needed.
 
 ### Crate Unpacker
 ![atprk_crateunpackericon](https://user-images.githubusercontent.com/100763026/205488254-1d9b334c-aaa1-43d0-b6ac-c0007c37c8dd.png) The Crate Unpacker is a Penguin merchant found in the second wagon, on the left from the ![mechcraftingtableicon](https://user-images.githubusercontent.com/100763026/205488293-c3d33812-882b-4b20-940c-889ef67b555b.png) Mech Part Crafting Table. This merchant can take any trade goods crate and unpack its contents, granting some loot depending on the type of a crate and players' luck. Unpacking each crate costs 1 ![dubloon](https://user-images.githubusercontent.com/100763026/205488389-7630acc3-9ad9-4aac-9985-661de22b0c78.png) Dubloon.
