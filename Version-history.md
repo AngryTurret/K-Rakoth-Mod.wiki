@@ -3,12 +3,13 @@ This page lists all of the public versions of the K'Rakoth mod.
 # Public Releases
 | Version | Release date | Notable changes |
 | ------------- | ------------- | ------------- |
-| 1.3.5 | September 23rd, 2022 | _(The latest GitHub release)_ Minor fixes |
-| 1.3.4 | August 22nd, 2022 | _(The latest Steam release)_ Added the Artifact Recycler; some items cannot be uncrafted via the Universal Uncrafter |
+| **1.4.0** | July 3rd, 2023 | _(The latest release)_ Introduced Chthonian moons, the Infinity Maze and the Submerged Citadel dungeon; added a one-time Relic Seeker mission; added Rotten Sanctum and Cryonic Vents mini-biomes to Boiling planets; assorted additions and fixes  |
+| 1.3.5 | September 23rd, 2022 | Minor fixes |
+| 1.3.4 | August 22nd, 2022 | Added the Artifact Recycler; some items cannot be uncrafted via the Universal Uncrafter |
 | 1.3.3 | July 21st, 2022 | Added rare monster variants |
 | 1.3.2 | July 1st, 2022 | Minor fixes |
 | 1.3.1 | June 28th, 2022 | Minor fixes |
-| **1.3.0** | June 27th, 2022 | Introduced the ST Syllectis, a unique location with several new quest NPCs; added Forgotten Mountains and Amber mini-biomes to Ashy planets, added Kessler Field and Shattered Shiled biomes to Boiling planets; added new outlaw NPCs  |
+| **1.3.0** | June 27th, 2022 | Introduced the ST Syllectis, a unique location with several new quest NPCs; added Forgotten Mountains and Amber mini-biomes to Ashy planets, added Kessler Field and Shattered Shield biomes to Boiling planets; added new outlaw NPCs  |
 | 1.2.4 | March 30th, 2022 | Minor fixes |
 | 1.2.3 | March 30th, 2022 | Added the Chthonic Complex mini-biome; tweaked dungeon spawnrate |
 | 1.2.2 | March 4th, 2022 | Minor fixes |
@@ -30,4 +31,4 @@ This page lists all of the public versions of the K'Rakoth mod.
 
 ### Stellar Mysteries (1.3)
 
-### Stars and Waves (1.4 - upcoming)
+### Stars and Waves (1.4)
