@@ -36,6 +36,8 @@ The Relic Seeker NPCs recognize multiple modded races and have a chance to comme
 * Saturnian and Thaumoth (The Saturnians Mod)
 * Dragon (Futara's Dragon Race)
 * Pengukin (Pengukin Race)
+* Sheye (Pandora's Box)
+* Elunite (Elunite Race)
 
 Note: even though some Frackin' Universe and Arcana races also receive unique dialog options, those are limited to the respective patches.
 
