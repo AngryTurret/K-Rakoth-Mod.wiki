@@ -53,5 +53,6 @@ While technically optional, these patches provide better experience when playing
 * **MYSTIC MIRROR Patch (by Armok)** - Adds two new sandboxes to the Mystic Mirror, based on both planets from the K'Rakoth Mod.
 * **Project Ancient Cosmos Patch (made in collaboration with Pixelflame)**
 * **Project Redemption Patch (made in collaboration with Armok)**
+* **Tanz Lighting Patch (by Niffe)**
 
 These patches can be downloaded either from their corresponding Steam Workshop pages or [the separate GitHub repository](https://github.com/AngryTurret/K-Rakoth-Mod-Patches).
