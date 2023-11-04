@@ -26,11 +26,12 @@ The future updates should eventually extend Colt's questline and culminate in a 
 ### Vault Raider
 ![atprk_vaultraidericon](https://user-images.githubusercontent.com/100763026/205487333-1f59f0c9-a2b7-41ab-b0e2-4ec879ce2d2a.png) Jade the Vault Raider is a Deadbeat NPC who spawns after completing 5 Libra's requests. She can be found in the last wagon, standing right under the Deactivated Terraformer. While her exact rank among the Relic Seekers is unclear, she explores the Ancient ruins and challenges players to enter any Ancient Vault.
 
-She currently offers 1 new quest (2 if certain patches are installed):
+She currently offers 2 quests (3 if certain patches are installed):
 * Raiders of the Lost Ark - clear the Ancient Vault, then scan the ![icon](https://user-images.githubusercontent.com/100763026/205487471-196811ab-5b3d-485c-8938-d86e6aaab5e6.png) Terraforge and the ![icon](https://user-images.githubusercontent.com/100763026/205487450-9f6a9fd2-1b8a-40a7-b809-f848c57b5f63.png) Weapon Upgrade Anvil.
+* Infinity and Beyond - obtain the ![atprk_infinitymicrogate](https://github.com/AngryTurret/K-Rakoth-Mod/assets/100763026/d8be7974-bb88-4bb0-9085-6f155e4297de) Infinity Microgate and attach it to the ![atprk_relicseekerhqteleporteruniqueicon](https://github.com/AngryTurret/K-Rakoth-Mod/assets/100763026/bf5c7f57-6059-4f43-80bb-5663c7e3a6aa) Relic Seeker Teleporter.
 * Like a Boss (requires Extended Story Patch) - collect 5 Ancient Fragments.
 
-Completing her first quest gives access to the Vault Raider's Stash where players can buy assorted Ancient-themed traps and items using ![essence](https://user-images.githubusercontent.com/100763026/205487508-b1d0a1d4-0fd5-4503-9996-9a7d927d54e3.png) Ancient Essence.
+Completing her first quest gives access to the ![atprk_vaultraidershopicon](https://github.com/AngryTurret/K-Rakoth-Mod/assets/100763026/278b016f-b861-43e8-afc0-517edcfac5be) Vault Raider's Stash where players can buy assorted Ancient-themed traps and items using ![essence](https://user-images.githubusercontent.com/100763026/205487508-b1d0a1d4-0fd5-4503-9996-9a7d927d54e3.png) Ancient Essence, as well as the Infinity Microgate.
 
 ### Randy (upcoming)
 ![atprk_mechbotrandyicon](https://github.com/AngryTurret/K-Rakoth-Mod/assets/100763026/791d3526-d642-4b3c-9686-8810a083a193) Randy is a friendly Repairbot who can be found hanging out in the mech bay. He currently doesn't do anything (other than trying to start a conversation that doesn't go anywhere) but he will receive a few mech-related quests in the future updates.
