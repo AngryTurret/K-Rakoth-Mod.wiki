@@ -17,6 +17,7 @@ The K'Rakoth Mod has native compatibility with the following mods:
 * **Detailed Ship Encounters** - alters the Relic Seeker Ship's description.
 * **DigitalCraftingMegapatch** - adds the K'Rakoth mod support to the DigitalCrafting mod.
 * **Frackin' Stations Interface** - applies the new interface to the K'Rakoth crafting stations.
+* **Miniknog Armor** - changes both the Area 48 pilots' armor and the Praetor Mech sprites.
 * **Novakid Codices** - the new Novakid codex is moved to the Novakid codex tab.
 
 ### NPC Interactions
@@ -45,7 +46,6 @@ Note: even though some Frackin' Universe and Arcana races also receive unique di
 While technically optional, these patches provide better experience when playing with both the K'Rakoth Mod and one or several of the following mods:
 * **Arcana Patch**
 * **Craftable Microformers Patch**
-* **Elithian Races Patch (upcoming)** - not released yet.
 * **Extended Story Patch**
 * **Frackin' Universe Addon**
 * **Many Tabs Patch (by jss2a98aj)** - adds a separate tab for translated K'Rakoth codex entries.
