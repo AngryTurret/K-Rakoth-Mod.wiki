@@ -43,14 +43,14 @@ The Relic Seeker NPCs recognize multiple modded races and have a chance to comme
 Note: even though some Frackin' Universe and Arcana races also receive unique dialog options, those are limited to the respective patches.
 
 # Mods with Integration Patches
-While technically optional, these patches provide better experience when playing with both the K'Rakoth Mod and one or several of the following mods:
+While technically optional, these patches provide better experience when playing with both the K'Rakoth Mod and one (or several) of the following mods:
 * **Arcana Patch**
 * **Craftable Microformers Patch**
 * **Extended Story Patch**
 * **Frackin' Universe Addon**
 * **Many Tabs Patch (by jss2a98aj)** - adds a separate tab for translated K'Rakoth codex entries.
 * **Maple32 Patch**
-* **MYSTIC MIRROR Patch (by Armok)** - Adds two new sandboxes to the Mystic Mirror, based on both planets from the K'Rakoth Mod.
+* **MYSTIC MIRROR Patch (by Armok)** - Adds two new sandboxes to the Mystic Mirror, based on planets from the K'Rakoth Mod.
 * **Project Ancient Cosmos Patch (made in collaboration with Pixelflame)**
 * **Project Redemption Patch (made in collaboration with Armok)**
 * **Tanz Lighting Patch (by Niffe)**
