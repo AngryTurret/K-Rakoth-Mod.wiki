@@ -3,7 +3,8 @@ This page lists all of the public versions of the K'Rakoth mod.
 # Public Releases
 | Version | Release date | Notable changes |
 | ------------- | ------------- | ------------- |
-| 1.4.3 | November 26th, 2023 _(The latest release)_ | Dungeon adjustments |
+| 1.4.4 | December 29th, 2023 _(The latest release)_ | Minor fixes |
+| 1.4.3 | November 26th, 2023 | Multiple dungeon adjustments, added protection to the Area 48 dungeon |
 | 1.4.2 | July 14th, 2023 | Minor fixes |
 | 1.4.1 | July 11th, 2023 | Minor fixes |
 | **1.4.0** | July 3rd, 2023 | Introduced Chthonian moons, the Infinity Maze and the Submerged Citadel dungeon; added a one-time Relic Seeker mission; added Rotten Sanctum and Cryonic Vents mini-biomes to Boiling planets; assorted additions and fixes  |
