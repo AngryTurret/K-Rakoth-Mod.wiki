@@ -31,9 +31,23 @@ This page lists all of the public versions of the K'Rakoth mod.
 
 # Major Updates
 ### The Darkest Depths (1.1)
+**The Darkest Depths** was the first major update, as well as the first update to introduce a brand new planet type: ![atprk_boilingocean](https://user-images.githubusercontent.com/100763026/204138758-22cc31f6-79da-4ed7-aa2b-d19b02c3e7cf.png) Boiling Ocean (renamed to Boiling in the later versions). Just like the vanilla ![ocean](https://user-images.githubusercontent.com/100763026/204137453-b9b23fe8-64ee-4e37-8674-dd7ee23884c3.png) Oceanic planets, Boiling planets featured two primary biomes with their own unique mincrodungeons. Additionally, there was a 50/50 chance to find either a Sponge or an Underwater Minefield mini-biome below the surface.
+
+This update also introduced new codex entries, furniture, and dungeon segments. The collection menus were updated to include the new monsters and action figures added by the mod.
 
 ### From the Ashes (1.2)
+**From the Ashes** was the second major update. Just like its predecessor, this update was focused on adding new environments as well as enhancing the existing ones. The first notable location introduced by this version was the ![atprk_ashworld](https://user-images.githubusercontent.com/100763026/204138761-23770f74-3bb0-46a9-affc-0c55598871b8.png) Ashy planet. It spawned around temperate stars and became the most likely place to find ![atprk_glitchdevouttower](https://user-images.githubusercontent.com/100763026/204138947-ea807a33-db72-412b-a71e-49f07297132c.png) Glitch Devout Towers. There were also plans to introduce two mini-biomes unique to this planet type but they had to be delayed til the 1.3.0 update.
+
+Moreover, this update enhanced the previously added Boiling planets: they received multiple new fish types that can be caught using a Fishing Rod, and a neutral ![atprk_seatrench](https://user-images.githubusercontent.com/100763026/204138124-2c6e1ab1-9de3-46d9-a198-405f8425856a.png) Sea Trench dungeon that acts as a natural feature and the only source of ![atprk_exoticstarfish](https://github.com/AngryTurret/K-Rakoth-Mod/assets/100763026/dfdc487c-2bde-4fd7-8d1b-d45d48fcfe91) Exotic Starfish. Meanwhile, the vanilla ![scorchedcity](https://user-images.githubusercontent.com/100763026/204137389-2c206639-b458-475c-8baf-8611d3a08863.png) Scorched planets received its second mini-biome, the Ship Graveyard, that could spawn instead of the Polluted mini-biome.
+
+Other features include new furniture sets, food types, and enhanced ![atprk_4dcraftingicon](https://github.com/AngryTurret/K-Rakoth-Mod/assets/100763026/1b771a9e-754e-4472-93da-780355932b78) Dimensional Compressor functionality.
 
 ### Stellar Mysteries (1.3)
+**Stellar Mysteries** was an update that significally expanded the Relic Seeker faction by giving them the ![atprk_relicseekerhq](https://user-images.githubusercontent.com/100763026/205647284-2468d2fc-74f8-4dff-a2fc-d41cb73d1d41.png) ST Syllectis, a hub location similar to the Outpost. This location housed three named NPCs, each with a corresponding questline covering different aspects of the mod: ![atprk_relicseekerlibraicon](https://user-images.githubusercontent.com/100763026/205487314-0c95d445-813d-4c74-b3bc-a0d0fd7d1959.png) Libra Eclipse (collecting rare, dungeon-specific objects), ![atprk_relicseekercolticon](https://user-images.githubusercontent.com/100763026/205487290-1ec8e58f-a1c0-467c-aaad-3ee97364bf06.png) Colt (searching for clues about Ri'shaan's true nature), and ![atprk_vaultraidericon](https://user-images.githubusercontent.com/100763026/205487333-1f59f0c9-a2b7-41ab-b0e2-4ec879ce2d2a.png) Jade the Vault Raider (exploring the Ancient Vaults). There were also two vendor NPCs: ![atprk_starcartographericon](https://user-images.githubusercontent.com/100763026/205487990-ea489bb9-d098-4fba-9c82-780adcd0c20c.png) Starklance the Star Cartographer and the ![atprk_crateunpackericon](https://user-images.githubusercontent.com/100763026/205488254-1d9b334c-aaa1-43d0-b6ac-c0007c37c8dd.png) Crate Unpacker.
+
+Another prominent feature of this release was new environments. Ashy planets finally received two mini-biomes, Amber and Forgotten Mountains, complete with furniture sets, monsters and items. In the meantime, Boiling planets gained two alternate orbital biomes: a Kessler Field and a Shattered Shield.
+
+Further changes include the Dimensional Compressor UI overhaul, built-in mod support and multiple minor fixes.
 
 ### Stars and Waves (1.4)
+**Stars and Waves** is the latest and currently the largest major update.
