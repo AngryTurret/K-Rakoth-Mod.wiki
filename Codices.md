@@ -38,11 +38,15 @@ Unlike most other races, the K'Rakoths used their own writing system. For this r
 | ![atprk_krakothtextpsi](https://user-images.githubusercontent.com/100763026/204378404-1691ad88-0b12-4db6-806d-fc9c558013fb.png) **K'Rakoth Codex Psi** | ![atprk_krakothcodexpsiicon](https://user-images.githubusercontent.com/100763026/204382653-fd80a9a4-f009-4f89-8820-8027265ee692.png) Exploring the Infinity | Infinity Maze dungeon |
 
 Moreover, certain integration patches for other mods add new K'Rakothan codices.
-| Name | Translated version | Found in | Required patch |
-| ------------- | ------------- | ------------- | ------------- |
-| ![atprk_fukrakothtextduo](https://user-images.githubusercontent.com/100763026/204383326-be99ecb0-8c86-4023-ad7a-c8df6ac7c7f7.png) **K'Rakoth Codex Duo** | ![atprk_fukrakothcodexduoicon](https://user-images.githubusercontent.com/100763026/204383392-b639dd01-6e3a-4160-bd9a-9a3885957b1c.png) The Grand Impersonator | Church of Ri'shaan dungeon | Frackin' Universe Addon |
-| ![atprk_krakothtextlapsus](https://user-images.githubusercontent.com/100763026/232252648-3443104a-7153-4e82-81bd-7322df4e8360.png) **K'Rakoth Codex Lapsus** | ![atprk_krakothcodexlapsusicon](https://user-images.githubusercontent.com/100763026/232252641-e8b99f44-f3d9-4464-b4c8-d5f2cd8d9570.png) Fallen Scavengers | Scorched biome microdungeons | Project Redemption Patch |
-| ![pfat_krakothtextnihil](https://user-images.githubusercontent.com/100763026/204383654-ca3fbbb0-72e5-4ff5-b83d-1e3be64919b8.png) **K'Rakoth Codex Nihil** | ![pfat_krakothcodexnihilicon](https://user-images.githubusercontent.com/100763026/204383731-7b406337-1eb3-42be-9607-392b6cb42c98.png) Cursed Planets | Cosmic biome rare microdungeons | Project Ancient Cosmos Patch |
+<details> 
+  <summary> Click here to see integration patch content </summary>
+   
+   | Name | Translated version | Found in | Required patch |
+   | ------------- | ------------- | ------------- | ------------- |
+   | ![atprk_fukrakothtextduo](https://user-images.githubusercontent.com/100763026/204383326-be99ecb0-8c86-4023-ad7a-c8df6ac7c7f7.png) **K'Rakoth Codex Duo** | ![atprk_fukrakothcodexduoicon](https://user-images.githubusercontent.com/100763026/204383392-b639dd01-6e3a-4160-bd9a-9a3885957b1c.png) The Grand Impersonator | Church of Ri'shaan dungeon | Frackin' Universe Addon |
+   | ![atprk_krakothtextlapsus](https://user-images.githubusercontent.com/100763026/232252648-3443104a-7153-4e82-81bd-7322df4e8360.png) **K'Rakoth Codex Lapsus** | ![atprk_krakothcodexlapsusicon](https://user-images.githubusercontent.com/100763026/232252641-e8b99f44-f3d9-4464-b4c8-d5f2cd8d9570.png) Fallen Scavengers | Scorched biome microdungeons | Project Redemption Patch |
+   | ![pfat_krakothtextnihil](https://user-images.githubusercontent.com/100763026/204383654-ca3fbbb0-72e5-4ff5-b83d-1e3be64919b8.png) **K'Rakoth Codex Nihil** | ![pfat_krakothcodexnihilicon](https://user-images.githubusercontent.com/100763026/204383731-7b406337-1eb3-42be-9607-392b6cb42c98.png) Cursed Planets | Cosmic biome rare microdungeons | Project Ancient Cosmos Patch |
+</details>
 
 ### ![tab_other_select](https://user-images.githubusercontent.com/100763026/204377006-49c015a6-390a-415b-b30b-e3b4e18cf4af.png) Unsorted
 | Name | Found in |
@@ -52,8 +56,12 @@ Moreover, certain integration patches for other mods add new K'Rakothan codices.
 | ![atprk_anneliskbroadcast](https://user-images.githubusercontent.com/100763026/204372067-5a9d47b0-40c8-4e8a-848f-0885cb854953.png) **The Lost Broadcast** | Crafted at the ![atprk_reconstructiontableicon](https://user-images.githubusercontent.com/100763026/204372978-f0f63f90-57f5-4410-bb7f-9d973cbc704f.png) Reconstruction Table |
 
 Some integration patches add even more miscellaneous codex entries.
-| Name | Found in | Required patch |
-| ------------- | ------------- | ------------- |
-| ![pfat_ancientcodex_krakoth](https://user-images.githubusercontent.com/100763026/204384678-1725f266-8258-45e8-a1c7-be46aaf16b67.png) **Hope for Nothing** | Astral Wilds biome | Project Ancient Cosmos Patch |
-| ![atprk_deadbeatreport](https://user-images.githubusercontent.com/100763026/204373290-93ccaba9-baff-4249-8537-a01db7961739.png) **Simulation Report** | Crafted at the ![atprk_reconstructiontableicon](https://user-images.githubusercontent.com/100763026/204372978-f0f63f90-57f5-4410-bb7f-9d973cbc704f.png) Reconstruction Table | Project Redemption Patch |
-| ![pfat_ancientcodex_krakoth](https://user-images.githubusercontent.com/100763026/204384678-1725f266-8258-45e8-a1c7-be46aaf16b67.png) **The False Lords** | Astral Wilds biome | Project Ancient Cosmos Patch |
+<details> 
+  <summary> Click here to see integration patch content </summary>
+   
+   | Name | Found in | Required patch |
+   | ------------- | ------------- | ------------- |
+   | ![pfat_ancientcodex_krakoth](https://user-images.githubusercontent.com/100763026/204384678-1725f266-8258-45e8-a1c7-be46aaf16b67.png) **Hope for Nothing** | Astral Wilds biome | Project Ancient Cosmos Patch |
+   | ![atprk_deadbeatreport](https://user-images.githubusercontent.com/100763026/204373290-93ccaba9-baff-4249-8537-a01db7961739.png) **Simulation Report** | Crafted at the ![atprk_reconstructiontableicon](https://user-images.githubusercontent.com/100763026/204372978-f0f63f90-57f5-4410-bb7f-9d973cbc704f.png) Reconstruction Table | Project Redemption Patch |
+   | ![pfat_ancientcodex_krakoth](https://user-images.githubusercontent.com/100763026/204384678-1725f266-8258-45e8-a1c7-be46aaf16b67.png) **The False Lords** | Astral Wilds biome | Project Ancient Cosmos Patch |
+</details>
