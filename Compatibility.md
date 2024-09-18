@@ -51,9 +51,9 @@ While technically optional, these patches provide better experience when playing
 * **[Craftable Microformers Patch](https://steamcommunity.com/sharedfiles/filedetails/?id=2998465051)**
 * **[Extended Story Patch](https://steamcommunity.com/sharedfiles/filedetails/?id=2828324239)**
 * **[Frackin' Universe Addon](https://steamcommunity.com/sharedfiles/filedetails/?id=2605267672)**
-* **Many Tabs Patch (by jss2a98aj)** - adds a separate tab for translated K'Rakoth codex entries.
+* **[Many Tabs Patch](https://steamcommunity.com/sharedfiles/filedetails/?id=2864852527) (by jss2a98aj)** - adds a separate tab for translated K'Rakoth codex entries.
 * **[Maple32 Patch](https://steamcommunity.com/sharedfiles/filedetails/?id=2832790747)**
-* **MYSTIC MIRROR Patch (by Armok)** - Adds two new sandboxes to the Mystic Mirror, based on planets from the K'Rakoth Mod.
+* **[MYSTIC MIRROR Patch](https://steamcommunity.com/sharedfiles/filedetails/?id=2854391147) (by Armok)** - Adds two new sandboxes to the Mystic Mirror, based on planets from the K'Rakoth Mod.
 * **[Project Ancient Cosmos Patch](https://steamcommunity.com/sharedfiles/filedetails/?id=2800045635) (made in collaboration with Pixelflame)**
 * **[Project Redemption Patch](https://steamcommunity.com/sharedfiles/filedetails/?id=2821879793) (made in collaboration with Armok)**
 * **[Spawnable Items Addon](https://steamcommunity.com/sharedfiles/filedetails/?id=3290014604) (by scripper2002)**
