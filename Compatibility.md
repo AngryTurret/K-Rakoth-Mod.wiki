@@ -6,7 +6,7 @@ The K'Rakoth Mod has native compatibility with the following mods:
 * **More Planet Info** - all dungeons added by the K'Rakoth Mod are displayed with unique icons.
 * **New Printers** - relevant K'Rakoth tiles, organic items, and Ancient objects can be found in this mod's printers.
 * **nuggubs' Mega Mod** - enables the Relic Seeker Shipping Container which can be bought at the Multiverse Goods.
-* **Planet Search (upcoming)** - the mod's dungeons will display proper names and icons in the search menu.
+* **Planet Search (upcoming)** - the mod's dungeons and biomes will display proper names and icons in the search menu.
 * **Prop Pack (FU/standalone versions)** - enables certain objects, such as background variants of many of the K'Rakoth Mod's doors, a new potted plant, a flag pole for the Relic Seekers, unsmashable versions of some of the K'Rakoth Mod's smashables, and even a new addition to the monstrous furniture set.
 * **Tabula Rasa** - many items from the K'Rakoth Mod can be found within the Tabula Rasa.
 * **TrueSpace** - Ashy planets spawn as either warm or hot planets while Boiling planets can only spawn as hot planets.
@@ -14,6 +14,8 @@ The K'Rakoth Mod has native compatibility with the following mods:
 * **unseal trading crates** - integration for this mod's method of crate unpacking as well as allowing for it to use the K'Rakoth Mod's crates.
 
 ### Built-In Support in Other Mods
+* **Armor Augments Reborn** - the Chthonic armor set is supported by this mod.
+* **Better Logs** - adds new radiotrophic wood variants.
 * **Corporate Expansion** - General Munitions Co. military bases spawn on Ashy planets.
 * **Detailed Ship Encounters** - alters the Relic Seeker Ship's description.
 * **DigitalCraftingMegapatch** - adds the K'Rakoth mod support to the DigitalCrafting mod.
@@ -45,15 +47,16 @@ Note: even though some Frackin' Universe and Arcana races also receive unique di
 
 # Mods with Integration Patches
 While technically optional, these patches provide better experience when playing with both the K'Rakoth Mod and one (or several) of the following mods:
-* **Arcana Patch**
-* **Craftable Microformers Patch**
-* **Extended Story Patch**
-* **Frackin' Universe Addon**
+* **[Arcana Patch](https://steamcommunity.com/sharedfiles/filedetails/?id=2607069863)**
+* **[Craftable Microformers Patch](https://steamcommunity.com/sharedfiles/filedetails/?id=2998465051)**
+* **[Extended Story Patch](https://steamcommunity.com/sharedfiles/filedetails/?id=2828324239)**
+* **[Frackin' Universe Addon](https://steamcommunity.com/sharedfiles/filedetails/?id=2605267672)**
 * **Many Tabs Patch (by jss2a98aj)** - adds a separate tab for translated K'Rakoth codex entries.
-* **Maple32 Patch**
+* **[Maple32 Patch](https://steamcommunity.com/sharedfiles/filedetails/?id=2832790747)**
 * **MYSTIC MIRROR Patch (by Armok)** - Adds two new sandboxes to the Mystic Mirror, based on planets from the K'Rakoth Mod.
-* **Project Ancient Cosmos Patch (made in collaboration with Pixelflame)**
-* **Project Redemption Patch (made in collaboration with Armok)**
-* **Tanz Lighting Patch (by Niffe)**
+* **[Project Ancient Cosmos Patch](https://steamcommunity.com/sharedfiles/filedetails/?id=2800045635) (made in collaboration with Pixelflame)**
+* **[Project Redemption Patch](https://steamcommunity.com/sharedfiles/filedetails/?id=2821879793) (made in collaboration with Armok)**
+* **[Spawnable Items Addon](https://steamcommunity.com/sharedfiles/filedetails/?id=3290014604) (by scripper2002)**
+* **[Tanz Lighting Patch](https://steamcommunity.com/sharedfiles/filedetails/?id=3048263321) (by Niffe)**
 
-These patches can be downloaded either from their corresponding Steam Workshop pages or [the separate GitHub repository](https://github.com/AngryTurret/K-Rakoth-Mod-Patches).
+Most of these patches can be downloaded either from the corresponding Steam Workshop pages or [the separate GitHub repository](https://github.com/AngryTurret/K-Rakoth-Mod-Patches).
