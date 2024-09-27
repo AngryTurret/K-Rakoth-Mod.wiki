@@ -20,6 +20,7 @@ The K'Rakoth Mod has native compatibility with the following mods:
 * **Detailed Ship Encounters** - alters the Relic Seeker Ship's description.
 * **DigitalCraftingMegapatch** - adds the K'Rakoth mod support to the DigitalCrafting mod.
 * **Frackin' Stations Interface** - applies the new interface to the K'Rakoth crafting stations.
+* **Grassland Planet** - adds a new planet pin that can be bought from the Star Cartographer.
 * **Miniknog Armor** - changes both the Area 48 pilots' armor and the Praetor Mech sprites.
 * **Modded Legendary Tooltips** - adds enhanced tooltips to the mod's unique weapons.
 * **Novakid Codices** - the new Novakid codex is moved to the Novakid codex tab.
@@ -61,3 +62,8 @@ While technically optional, these patches provide better experience when playing
 * **[Tanz Lighting Patch](https://steamcommunity.com/sharedfiles/filedetails/?id=3048263321) (by Niffe)**
 
 Most of these patches can be downloaded either from the corresponding Steam Workshop pages or [the separate GitHub repository](https://github.com/AngryTurret/K-Rakoth-Mod-Patches).
+
+# Localization
+The core K'Rakoth Mod is currently available in the following languages:
+* **English (default)**
+* **[Chinese (simplified)](https://steamcommunity.com/sharedfiles/filedetails/?id=3337570888)**
