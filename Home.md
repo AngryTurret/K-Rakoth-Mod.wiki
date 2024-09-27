@@ -4,7 +4,8 @@
 
 This mod also introduces many new mini-biomes, monsters, furniture sets, collectibles and new NPC factions, both friendly and hostile ones.
 
-Please note that this page is heavily WIP and it will be gradually improved.
+> [!WARNING]
+> Please note that this wiki is heavily WIP and it will be gradually improved.
 
 ## Navigation
 ### Exploration
