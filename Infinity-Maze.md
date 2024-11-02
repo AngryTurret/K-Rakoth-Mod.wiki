@@ -22,16 +22,16 @@ As the name suggests, the Safe dimension is the only place within the Infinity M
 A door leading to the Safe Dimension has a 1/10 chance to replace any other exit door.
 
 # Tips
-### General:
+### General
 - Keep in mind that the Infinity Maze is a tier 8 dungeon and prepare appropriately: enemies that spawn there will have a lot of health and increased damage.
 - Just like with occasional planetary encounters, you may sometimes run into small groups of bandits right next to your spawning point. Be ready to defend yourself.
 - Equipping any Distortion Sphere tech will be useful to reach hidden Essence Chests and statues that drop Ancient Shards.
 
-### Building challenges:
+### Building challenges
 - While you are guaranteed to find chests filled with ancient bricks, more often than not they only contain the minimal amount of blocks required to proceed. If this is not enough for you, you can bring your own building blocks that are easy to break.
 - Make sure that you have unlocked the wiring tool. It will be needed to complete one of the challenges.
 
-### Mech challenges:
+### Mech challenges
 - It is best to equip weapons with high precision: a few of these challenges involve guiding the Ancient Hoverball to its goal, shooting wired targets, and avoiding hitting the reflective prisms.
 - For the same reason, it is not recommended to equip drone-type weapons since they will inevitably target said prisms and the Hoverball, hindering your progress.
 - There are two ways to figure out which space monsters can be killed. Firstly, pay attention to their cores and projectiles: if they glow orange, they are destructible. If they glow purple, this means nothing will kill them (unless you have some ludicrously overpowered equipment from other mods). Secondly, some of the indestructible monsters are not indicated by your mech's sensors.
