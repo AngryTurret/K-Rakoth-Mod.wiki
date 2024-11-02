@@ -22,6 +22,10 @@ This mod also introduces many new mini-biomes, monsters, furniture sets, collect
   * ![atprk_relicseekerlibraicon](https://user-images.githubusercontent.com/100763026/204130406-7672fbfa-ea87-4eb2-ac15-3fb127523908.png) Quest NPCs
 
 ### Items
+* Equipment
+  * Armor
+  * Weapons
+  * ![atprk_mechbodyrelicseeker](https://github.com/user-attachments/assets/a5c41355-4e26-49b7-8b3b-1120b7484d61) [Mech Parts](https://github.com/AngryTurret/K-Rakoth-Mod/wiki/Mech-parts)
 * Crafting
   * ![atprk_reconstructiontableicon](https://user-images.githubusercontent.com/100763026/204130020-610db983-cc6c-496d-8a1b-6f1ce7e5b5ba.png) [Crafting Stations](https://github.com/AngryTurret/K-Rakoth-Mod/wiki/Crafting-stations)
   * ![atprk_chthonicscraps](https://user-images.githubusercontent.com/100763026/204129997-b7af8b5b-2abb-4feb-a6bc-f30b415f35d8.png) Materials
