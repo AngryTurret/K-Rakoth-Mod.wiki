@@ -1,5 +1,8 @@
 Since the K'Rakoth Mod does not alter nor add any code-heavy mechanics, it is compatible with the majority of other mods. In case some severe incompatibilities are discovered, they will be listed on this page as soon as possible.
 
+# Known Compatibility Issues
+* **Aetherium Engine** - causes crashes upon landing on Ashy planets. The exact cause is currently unknown, other than that it is related to microdungeon generation.
+
 # Built-In Support
 The K'Rakoth Mod has native compatibility with the following mods:
 * **Enhanced Storage** - various containers from the K'Rakoth Mod gain extended functionality introduced in Enhanced Storage.
