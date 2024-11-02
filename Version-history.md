@@ -8,7 +8,7 @@ This page lists all of the public versions of the K'Rakoth mod.
 | 1.4.3 | November 26th, 2023 | Multiple dungeon adjustments, added protection to the Area 48 dungeon |
 | 1.4.2 | July 14th, 2023 | Minor fixes |
 | 1.4.1 | July 11th, 2023 | Minor fixes |
-| **1.4.0** | July 3rd, 2023 | Introduced Chthonian moons, the Infinity Maze and the Submerged Citadel dungeon; added a one-time Relic Seeker mission; added Rotten Sanctum and Cryonic Vents mini-biomes to Boiling planets; assorted additions and fixes  |
+| **1.4.0** | July 3rd, 2023 | Introduced Chthonian moons, the Infinity Maze and the Sunken Citadel dungeon; added a one-time Relic Seeker mission; added Rotten Sanctum and Cryonic Vents mini-biomes to Boiling planets; assorted additions and fixes  |
 | 1.3.5 | September 23rd, 2022 | Minor fixes |
 | 1.3.4 | August 22nd, 2022 | Added the Artifact Recycler; some items cannot be uncrafted via the Universal Uncrafter |
 | 1.3.3 | July 21st, 2022 | Added rare monster variants |
@@ -50,4 +50,11 @@ Another prominent feature of this release was new environments. Ashy planets fin
 Further changes include the Dimensional Compressor UI overhaul, built-in mod support and multiple minor fixes.
 
 ### Stars and Waves (1.4)
-**Stars and Waves** is the latest and currently the largest major update.
+**Stars and Waves** is the latest and currently the largest update. It expanded Boiling planets even further by adding a unique Sunken Citadel dungeon and two alternate cave biomes: the Rotten Sanctum and the Cryonic Vents. The dungeon included rooms with guaranteed ![atprk-krakothrulerstatueicon](https://github.com/user-attachments/assets/f0cfdb0a-012c-4e43-80e1-8e52f1f6879c) Eldritch Ruler Statues in them, making Libra's quest easier to complete. Meanwhile the cave biomes came with new blocks, microdungeons and monsters; the Rotten Sanctum in particular featured treasure chests with codex entries needed for Colt's questline.
+
+Starting with this update, there was a small chance to encounter ![atprk_chthonianmoon](https://github.com/AngryTurret/K-Rakoth-Mod/assets/100763026/4280bab3-e876-4f87-b27b-6a74ee3faa20) Chthonian moons orbiting fiery stars. They acted as significantly harder versions of regular ![moon](https://github.com/user-attachments/assets/6a0203e0-30cd-4159-9690-a6d84b62d08f) Lunar worlds with stronger gravity, denser blocks, and more resources other than ![solidfuel](https://user-images.githubusercontent.com/100763026/204157867-3e11bd57-a1f6-4487-9360-a12445216ac0.png) ![liquidfuelicon](https://github.com/AngryTurret/K-Rakoth-Mod/assets/100763026/47490ef4-f604-4a07-b50d-2ef007c80835) Erchius Fuel. Hostile creatures such as Erchius Spooks and scattered groups of Shapeless Dwellers made Chthonian moon exploration ever riskier but also offered more loot.
+
+Furthermore, this update provided continuation to some of the existing Relic Seeker questlines: Libra started offering a one-time mission once the player completed her relic search quests, and Jade could open a way to the Infinity Maze, a never-ending gauntlet of challenge rooms. Finally, there were many smaller changes and additions for dungeons and mini-biomes, minor fixes, and fully functional Enhanced Storage support.
+
+### 1.5 (upcoming)
+**The unnamed 1.5 update** is an upcoming major update built around space exploration. It will feature a number of new space encounters, mech parts and mech-specific challenges.
