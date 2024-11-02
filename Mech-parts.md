@@ -21,7 +21,7 @@ The K'Rakoth Mod will introduce multiple custom mech parts in the future updates
 | ![atprk_mechboostermarksman](https://github.com/user-attachments/assets/4823af63-781f-4e1c-bf27-c10f0ab1ac29) **Marksman Mech Boosters** | ![Mech_Stat_5](https://github.com/user-attachments/assets/4c989f98-6947-4c58-809f-53218a0d9fc1) | ![Mech_Stat_4](https://github.com/user-attachments/assets/56c44d4a-f8c5-465a-9b48-ac9befa43bfc) |
 
 ### ![tabicon_mecharm](https://github.com/user-attachments/assets/df953c79-660f-4d95-8d1a-4a482b659325) Arms
-| Body piece | Energy usage | power |
+| Body piece | Power | Energy usage |
 | ------------- | ------------- | ------------- |
 | ------------- | ------------- | ------------- |
 
