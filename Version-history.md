@@ -3,7 +3,8 @@ This page lists all of the public versions of the K'Rakoth mod.
 # Public Releases
 | Version | Release date | Notable changes |
 | ------------- | ------------- | ------------- |
-| 1.4.5 | January 21st, 2024 _(The latest release)_ | Minor fixes |
+| 1.4.6 | November 14th, 2024 _(The latest Steam release)_ | Minor fixes |
+| 1.4.5 | January 21st, 2024 _(The latest GitHub release)_ | Minor fixes |
 | 1.4.4 | December 29th, 2023 | Minor fixes |
 | 1.4.3 | November 26th, 2023 | Multiple dungeon adjustments, added protection to the Area 48 dungeon |
 | 1.4.2 | July 14th, 2023 | Minor fixes |
