@@ -11,5 +11,5 @@ If TrueSpace is installed, planets spawn differently from vanilla and are limite
 | Name | Temperature zones |
 | ------------- | ------------- |
 | ![atprk_ashworld](https://user-images.githubusercontent.com/100763026/204138761-23770f74-3bb0-46a9-affc-0c55598871b8.png) **Ashy** | Warm, Hot |
-| ![atprk_boilingocean](https://user-images.githubusercontent.com/100763026/204138758-22cc31f6-79da-4ed7-aa2b-d19b02c3e7cf.png) **Boiling** | Hot |
-| ![atprk_chthonianmoon](https://github.com/AngryTurret/K-Rakoth-Mod/assets/100763026/4280bab3-e876-4f87-b27b-6a74ee3faa20) **Chthonian** | Spicy |
+| ![atprk_boilingocean](https://user-images.githubusercontent.com/100763026/204138758-22cc31f6-79da-4ed7-aa2b-d19b02c3e7cf.png) **Boiling** | Hot, Spicy |
+| ![atprk_chthonianmoon](https://github.com/AngryTurret/K-Rakoth-Mod/assets/100763026/4280bab3-e876-4f87-b27b-6a74ee3faa20) **Chthonian** | Hot, Spicy |
