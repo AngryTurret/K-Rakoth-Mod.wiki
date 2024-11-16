@@ -31,7 +31,7 @@ This mod also introduces many new mini-biomes, monsters, furniture sets, collect
   * ![atprk_chthonicscraps](https://user-images.githubusercontent.com/100763026/204129997-b7af8b5b-2abb-4feb-a6bc-f30b415f35d8.png) Materials
 * Collectibles
   * ![atprk_krakothtextbeta](https://user-images.githubusercontent.com/100763026/204129978-b2fc5107-5d52-4874-9398-aaaf11c457c3.png) [Codices](https://github.com/AngryTurret/K-Rakoth-Mod/wiki/Codices)
-  * ![atprk_lunarcrustoiseaf](https://user-images.githubusercontent.com/100763026/204130258-79425130-1fef-454d-9996-5e02861ae45b.png) Action Figures
+  * ![atprk_krakothmantisdroneaf](https://github.com/user-attachments/assets/33116412-a084-45fd-a2ba-602da01a27a1) Action Figures
   * ![atprk_seatrenchstar1icon](https://user-images.githubusercontent.com/100763026/204130275-d3d3cdb4-1d77-492e-be87-b39b5e6a8ff3.png) [Fish](https://github.com/AngryTurret/K-Rakoth-Mod/wiki/Monsters#fish)
   * ![atprk_fenronfossil1icon](https://user-images.githubusercontent.com/100763026/204130239-db25cb0d-9414-40e3-a784-3943fd2fdb87.png)
 Fossils
@@ -39,7 +39,7 @@ Fossils
 
 ### Lore
 * Races
-  * [K'Rakoths](https://github.com/AngryTurret/K-Rakoth-Mod/wiki/K'Rakoths)
+  * ![atprk_krakothdungeon](https://user-images.githubusercontent.com/100763026/204138168-5d9fe123-8d48-4615-9046-d5a5d7b339b8.png) [K'Rakoths](https://github.com/AngryTurret/K-Rakoth-Mod/wiki/K'Rakoths)
   * Fenrons
   * Nooliths
   * Annelisks
