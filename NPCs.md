@@ -6,15 +6,15 @@ Outlaws are hostile NPCs who show up during randomly generated NPC quests and mu
 | Name | Race | Amount |
 | ------------- | ------------- | ------------- |
 | **Alien Invader** | Ayylien (technically ![human](https://user-images.githubusercontent.com/100763026/204140475-2a540366-e6b2-4eca-ace3-b663b93cc253.png) Human) | Group |
-| **Creepy Glitch Cultist** | ![glitch](https://user-images.githubusercontent.com/100763026/204140413-d0b2e0c1-b784-4b43-be11-37435d1039d0.png) Glitch | Group |
-| **Glitch Devout** | ![glitch](https://user-images.githubusercontent.com/100763026/204140413-d0b2e0c1-b784-4b43-be11-37435d1039d0.png) Glitch | Group |
-| **Glitch Devout Diver** | ![glitch](https://user-images.githubusercontent.com/100763026/204140413-d0b2e0c1-b784-4b43-be11-37435d1039d0.png) Glitch | Group |
+| **Devout Knight** | ![glitch](https://user-images.githubusercontent.com/100763026/204140413-d0b2e0c1-b784-4b43-be11-37435d1039d0.png) Glitch | Group |
+| **Devout Diver** | ![glitch](https://user-images.githubusercontent.com/100763026/204140413-d0b2e0c1-b784-4b43-be11-37435d1039d0.png) Glitch | Group |
+| **Eldritch Cultist** | ![glitch](https://user-images.githubusercontent.com/100763026/204140413-d0b2e0c1-b784-4b43-be11-37435d1039d0.png) Glitch | Group |
 | **Oldschool Thug** | ![human](https://user-images.githubusercontent.com/100763026/204140475-2a540366-e6b2-4eca-ace3-b663b93cc253.png) Human | Group |
-| **Heavily Armored Rogue** | ![glitch](https://user-images.githubusercontent.com/100763026/204140413-d0b2e0c1-b784-4b43-be11-37435d1039d0.png) Glitch | Single |
+| **Chthonic Rogue** | ![glitch](https://user-images.githubusercontent.com/100763026/204140413-d0b2e0c1-b784-4b43-be11-37435d1039d0.png) Glitch | Single |
 | **Lone Zealot** | ![glitch](https://user-images.githubusercontent.com/100763026/204140413-d0b2e0c1-b784-4b43-be11-37435d1039d0.png)Glitch | Single |
 | **Mad Collector** | ![novakid](https://user-images.githubusercontent.com/100763026/204140405-5372b6c7-005a-482d-8b0e-f4fa03a0d579.png) Novakid | Single |
 | **Ruthless Vigilante** | ![novakid](https://user-images.githubusercontent.com/100763026/204140405-5372b6c7-005a-482d-8b0e-f4fa03a0d579.png) Novakid | Single |
-| **Unicorn-Obsessed Madman** | ![human](https://user-images.githubusercontent.com/100763026/204140475-2a540366-e6b2-4eca-ace3-b663b93cc253.png) Human | Single |
+| **Unicorn Warrior** | ![human](https://user-images.githubusercontent.com/100763026/204140475-2a540366-e6b2-4eca-ace3-b663b93cc253.png) Human | Single |
 
 # Tenants
 Tenants can be summoned using Colony Deeds in rooms filled with furniture. The type of a spawned tenant is determined by object tags of each furniture item.
