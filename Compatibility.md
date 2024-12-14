@@ -27,6 +27,7 @@ The K'Rakoth Mod has native compatibility with the following mods:
 * **Miniknog Armor** - changes both the Area 48 pilots' armor and the Praetor Mech sprites.
 * **Modded Legendary Tooltips** - adds enhanced tooltips to the mod's unique weapons.
 * **Novakid Codices** - the new Novakid codex is moved to the Novakid codex tab.
+* **Relics of Revengence - Solus Song** - the mod's dungeon can spawn on Ashy planets.
 
 ### NPC Interactions
 The Relic Seeker NPCs recognize multiple modded races and have a chance to comment on them. These races include:
@@ -69,4 +70,4 @@ Most of these patches can be downloaded either from the corresponding Steam Work
 # Localization
 The core K'Rakoth Mod is currently available in the following languages:
 * **English (default)**
-* **[Chinese (simplified)](https://steamcommunity.com/sharedfiles/filedetails/?id=3337570888)**
+* **[Simplified Chinese](https://steamcommunity.com/sharedfiles/filedetails/?id=3337570888)**
