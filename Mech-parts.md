@@ -23,7 +23,15 @@ The K'Rakoth Mod will introduce multiple custom mech parts in the future updates
 ### ![tabicon_mecharm](https://github.com/user-attachments/assets/df953c79-660f-4d95-8d1a-4a482b659325) Arms
 | Body piece | Power | Energy usage |
 | ------------- | ------------- | ------------- |
-| ------------- | ------------- | ------------- |
+| ![atprk_mecharmfenronfist](https://github.com/user-attachments/assets/dc09e1c5-eb19-4f8a-a7b5-7c2f58c206a4) **Pneumatic Fist Mech Arm** | ![Mech_Stat_3](https://github.com/user-attachments/assets/e1733df4-9bfc-4692-a984-77aee001a81c) | 0.25 MJ/s |
+| ![atprk_mecharmnoolithdronelauncher](https://github.com/user-attachments/assets/d9bc9cb7-c328-40c4-a7ef-2cd001e67a00) **Comet Drone Mech Arm** | ![Mech_Stat_4](https://github.com/user-attachments/assets/56c44d4a-f8c5-465a-9b48-ac9befa43bfc) | 0.30 MJ/s |
+| ![atprk_mecharmanneliskbeamdrill](https://github.com/user-attachments/assets/39ca495e-ce2a-4a86-83cf-2f03bf6b313c) **Ouroboros Drill Mech Arm** | ![Mech_Stat_4](https://github.com/user-attachments/assets/56c44d4a-f8c5-465a-9b48-ac9befa43bfc) | 0.30 MJ/s |
+| ![atprk_mecharmkrakothbeamdrill](https://github.com/user-attachments/assets/5dd84a9a-00d9-4998-adc0-a48533b21b36) **Aeon Beam Mech Arm** | ![Mech_Stat_5](https://github.com/user-attachments/assets/4c989f98-6947-4c58-809f-53218a0d9fc1) | 0.30 MJ/s |
+| ![atprk_mecharmkrakothrifle](https://github.com/user-attachments/assets/bb39606c-b8d4-47fe-95ea-4a7eff1428cf) **Aeon Rifle Mech Arm** | ![Mech_Stat_5](https://github.com/user-attachments/assets/4c989f98-6947-4c58-809f-53218a0d9fc1) | 0.30 MJ/s |
+| ![atprk_mecharmkrakothmines](https://github.com/user-attachments/assets/af5d7f30-27dc-486c-b612-c1548a147f99) **Dual Aeon Mine Mech Arm** | ![Mech_Stat_5](https://github.com/user-attachments/assets/4c989f98-6947-4c58-809f-53218a0d9fc1) | 0.30 MJ/s |
+| ![atprk_mecharmkrakothdrone](https://github.com/user-attachments/assets/b74e012d-4bc2-4251-9a69-5496bcf09011) **Eldrone Mech Arm** | ![Mech_Stat_5](https://github.com/user-attachments/assets/4c989f98-6947-4c58-809f-53218a0d9fc1) | 0.30 MJ/s |
+| ![atprk_mecharmkrakothmissile](https://github.com/user-attachments/assets/cfcc179c-66dd-4481-8011-15fc4b54a4df) **Hyperblaster Mech Arm** | ![Mech_Stat_5](https://github.com/user-attachments/assets/4c989f98-6947-4c58-809f-53218a0d9fc1) | 0.30 MJ/s |
+| ![atprk_mecharmkrakothblade](https://github.com/user-attachments/assets/2c521f03-a030-4dcf-b4e0-e468ff3d9419) **Spatial Sword Mech Arm** | ![Mech_Stat_5](https://github.com/user-attachments/assets/4c989f98-6947-4c58-809f-53218a0d9fc1) | 0.30 MJ/s |
 
 ### ![tabicon_mechlegs](https://github.com/user-attachments/assets/489978dd-2750-47fd-bdbd-d3fb6272e47e) Legs
 | Body piece | Ground speed | Jump power |
