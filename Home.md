@@ -19,7 +19,7 @@ This mod also introduces many new mini-biomes, monsters, furniture sets, collect
 * [Dungeons](https://github.com/AngryTurret/K-Rakoth-Mod/wiki/Dungeons)
 * [Monsters](https://github.com/AngryTurret/K-Rakoth-Mod/wiki/Monsters)
 * [NPCs](https://github.com/AngryTurret/K-Rakoth-Mod/wiki/NPCs)
-  * ![atprk_relicseekerlibraicon](https://user-images.githubusercontent.com/100763026/204130406-7672fbfa-ea87-4eb2-ac15-3fb127523908.png) Quest NPCs
+  * ![atprk_relicseekerlibraicon](https://user-images.githubusercontent.com/100763026/204130406-7672fbfa-ea87-4eb2-ac15-3fb127523908.png) [Quest NPCs](https://github.com/AngryTurret/K-Rakoth-Mod/wiki/ST-Syllectis#quest-npcs)
 
 ### Items
 * Equipment
@@ -43,8 +43,10 @@ Fossils
   * Fenrons
   * Nooliths
   * Annelisks
+  * Ayyliens
 
 ### Miscellaneous
 * [Compatibility](https://github.com/AngryTurret/K-Rakoth-Mod/wiki/Compatibility)
 * [Version History](https://github.com/AngryTurret/K-Rakoth-Mod/wiki/Version-history)
+* [Scrapped Content](https://github.com/AngryTurret/K-Rakoth-Mod/wiki/Scrapped-content)
 * [Steam Workshop Page](https://steamcommunity.com/workshop/filedetails/?id=2604255131)
