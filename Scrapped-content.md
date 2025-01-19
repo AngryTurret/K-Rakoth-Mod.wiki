@@ -13,6 +13,11 @@ The early iteration of the Relic Seeker hub was vastly different from the ST Syl
 
 The entire location was eventually scrapped in favor of the current space train design, with the main building's layout recycled into the locomotive and the key NPCs changing their positions. A unique biome type (_atprk_relicseekerhqbiome_) previously used for the Relic Seeker HQ was converted into a copy of the vanilla space biome.
 
+### Insanity Maze
+Before the 1.4 update was released, a more challenging version of the Infinity Maze was briefly considered for implementation. It would feature a number of changes to challenge rooms to make them riskier: rearranged hallways, collapsed floors, upgraded traps that deal more damage, and stronger enemies. Aside from gameplay changes, the Insanity Maze had a dark red ambient light and was littered with dead tentacle blocks, which signified the Ruin's failed attempt to break into the pocket dimension.
+
+The Insanity Maze would be accessed with a special key bought from the Mysterious Gatekeeper. However, this concept saw no further development as other aspects of the mod had higher priority.
+
 # Planets and Biomes
 ### Junkyard
 Junkyard was one of the earliest planned mini-biomes for the mod, expected to spawn on some Scorched planets instead of Polluted mini-biomes. It would contain a number of microdungeons resembling crude huts built from scrap metal and heaps of random debris, and hostile gangs of Deadbeat scavengers would be a common sight there. A monster endemic to this mini-biome would be Garbadger - a pitch black creature with yellow eyes that used a tall garbage can as its shell.
@@ -24,6 +29,16 @@ Another early mini-biome idea was an unnamed type of environment themed around t
 
 While the mini-biome itself was never realized, its unique monster's basic concept evolved into the Statue Mimics: they look even more similar to the Vault Guardians, and their purple flames were directly inspired by the frozen fire furniture.
 
+### Shattered Planet
+Shattered planets were the mod author's early attempt at making a custom planet type. Unlike most planets however, the player would not be able to visit them directly, similar to Gas Giants. Their color scheme was similar to that of Ashy planets, and their icon featured chunks of the planet hovering above an exposed mantle.
+
+This planet type was never completed for multiple reasons. Firstly, even though Shattered planets could be generated around fiery stars during testing, they could not be viewed from the orbit due to unexpected technical difficulties. Secondly, there was no practical reason to implement a planet type that cannot be interacted with. Finally, by the time the release version of the mod was ready to launch, the concept of a shattered world had been explored by another mod, namely Maple32.
+
 # Miscellaneous
+### Singing Trifangle
+The Singing Trifangle was a concept for a new friendly NPC that would spawn aboard the ST Syllectis upon completing the Cold Embrace mission. It was a Devout Trifangle with green stripes that could walk on its spines (this particular idea was heavily inspired by the vulture droids from _Star Wars_). It would sell random instruments and mech horns for spare salvaged components; the exact offerings would rotate every 24 hours, similar to Frögg Furnishing.
+
+This NPC was eventually changed into Randy, a chatty Repaibot who appears aboard the ST Syllectis from the beginning. He currently does not serve any purpose, but the 1.5 update will give him an optional questline focused on mech challenges.
+
 ### Counterfeit Goods
-![atprk_fakerelicgoods](https://github.com/user-attachments/assets/26bd188c-6b0a-4c48-9002-1099689c911d) Counterfeit Goods were an additional type of trade items alongside Alien Fossils, Historical Records, Minor Artifacts and 4D Anomalies. Similar to other trade goods, they could be obtained from a trader NPC on some Relic Seeker ships and unpacked at the Crate Unpacker for 1 Dubloon to receive randomized loot. Its treasure pool was nearly identical to Minor Artifacts, with the only additions being the mod's rare crafting materials and junk items. Due to redundancy, Counterfeit Goods were scrapped before the 1.3.0 update.
+![atprk_fakerelicgoods](https://github.com/user-attachments/assets/26bd188c-6b0a-4c48-9002-1099689c911d) Counterfeit Goods were an additional type of trade items alongside Alien Fossils, Historical Records, Minor Artifacts and 4D Anomalies. Similar to other trade goods, they could be obtained from a trader NPC on some Relic Seeker Ships and unpacked at the Crate Unpacker for 1 Dubloon to receive randomized loot. Its treasure pool was nearly identical to Minor Artifacts, with the only additions being the mod's rare crafting materials and junk items. Due to redundancy, Counterfeit Goods were scrapped before the 1.3 update.
