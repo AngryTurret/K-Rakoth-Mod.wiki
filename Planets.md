@@ -1,4 +1,4 @@
-The K'Rakoth Mod adds two new planet types to explore.
+The K'Rakoth Mod adds three new planet types to explore.
 
 | Name | Tier | Surface biomes | Common dungeons | Notable resources |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
