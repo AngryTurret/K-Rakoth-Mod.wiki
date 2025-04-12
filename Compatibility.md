@@ -1,14 +1,14 @@
 Since the K'Rakoth Mod does not alter nor add any code-heavy mechanics, it is compatible with the majority of other mods. In case some severe incompatibilities are discovered, they will be listed on this page as soon as possible.
 
 # Known Compatibility Issues
-* **Aetherium Engine** - causes crashes upon landing on Ashy planets. The exact cause is currently unknown, other than that it is related to microdungeon generation.
+* **(Fixed) Aetherium Engine** - previously caused crashes upon landing on Ashy planets and getting close to certain microdungeons.
 
 # Built-In Support
 The K'Rakoth Mod has native compatibility with the following mods:
 * **Enhanced Storage** - various containers from the K'Rakoth Mod gain extended functionality introduced in Enhanced Storage.
 * **More Planet Info** - all dungeons added by the K'Rakoth Mod are displayed with unique icons.
 * **New Printers** - relevant K'Rakoth tiles, organic items, and Ancient objects can be found in this mod's printers.
-* **nuggubs' Mega Mod** - enables the Relic Seeker Shipping Container which can be bought at the Multiverse Goods.
+* **nuggubs' Mega Mod** - enables the Relic Seeker Shipping Container which can be bought at the Multiverse Goods. _This will be removed in the next update._
 * **Planet Search (upcoming)** - the mod's dungeons and biomes will display proper names and icons in the search menu.
 * **Prop Pack (FU/standalone versions)** - enables certain objects, such as background variants of many of the K'Rakoth Mod's doors, a new potted plant, a flag pole for the Relic Seekers, unsmashable versions of some of the K'Rakoth Mod's smashables, and even a new addition to the monstrous furniture set.
 * **Tabula Rasa** - many items from the K'Rakoth Mod can be found within the Tabula Rasa.
