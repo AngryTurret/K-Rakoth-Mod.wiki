@@ -6,6 +6,7 @@ Since the K'Rakoth Mod does not alter nor add any code-heavy mechanics, it is co
 # Built-In Support
 The K'Rakoth Mod has native compatibility with the following mods:
 * **Enhanced Storage** - various containers from the K'Rakoth Mod gain extended functionality introduced in Enhanced Storage.
+* **Galactic Almanach (upcoming)** - considered for the next major update.
 * **More Planet Info** - all dungeons added by the K'Rakoth Mod are displayed with unique icons.
 * **New Printers** - relevant K'Rakoth tiles, organic items, and Ancient objects can be found in this mod's printers.
 * **nuggubs' Mega Mod** - enables the Relic Seeker Shipping Container which can be bought at the Multiverse Goods. _This will be removed in the next update._
