@@ -20,20 +20,20 @@ These monsters can be naturally encountered in various biomes. As a rule, they a
 
 ### Rare Forms
 Almost all of the aforementioned monsters can be replaced with their rare forms.
-| Name | Element |
-| ------------- | ------------- |
-| ![atprk_algeistrare](https://github.com/AngryTurret/K-Rakoth-Mod/assets/100763026/b8d8f3ae-467a-4dc2-bab8-80b2aa8b8892) **Electric Algeist** | ![electric](https://user-images.githubusercontent.com/100763026/204157093-9e5a6fb7-b67e-457c-b15e-ae1a19d79046.png) Electricity |
-| ![atprk_ambryorarepic](https://user-images.githubusercontent.com/100763026/210084310-bd5eb44a-ec14-49e8-ac56-07614fce6d65.png) **Poison Ambryo** | ![poison](https://user-images.githubusercontent.com/100763026/204157116-cdf21972-e76d-430e-a897-360a7f52f561.png) Poison |
-| ![atprk_andronerarepic](https://user-images.githubusercontent.com/100763026/210084836-92fe4260-a6c4-4e2c-83d2-9a62ce297689.png) **Premium Androne** | None |
-| ![atprk_clamiarare](https://github.com/AngryTurret/K-Rakoth-Mod/assets/100763026/c0a4930c-05b4-4d65-b88e-baf7622f17c8) **Ice Clamia** | ![ice](https://user-images.githubusercontent.com/100763026/204157112-0344ce53-f468-409d-8a06-ae87fef47104.png) Ice |
-| ![atprk_crawleechrare](https://github.com/AngryTurret/K-Rakoth-Mod/assets/100763026/233a3564-43ff-40b4-874b-657574ef169a) **Poison Crawleech** | ![poison](https://user-images.githubusercontent.com/100763026/204157116-cdf21972-e76d-430e-a897-360a7f52f561.png) Poison |
-| ![atprk_duodungrare](https://github.com/AngryTurret/K-Rakoth-Mod/assets/100763026/76a02028-203b-46c3-bb04-beb2c81cf9d0) **Poison Duodung** | ![poison](https://user-images.githubusercontent.com/100763026/204157116-cdf21972-e76d-430e-a897-360a7f52f561.png) Poison |
-| ![atprk_oculopterrarepic](https://user-images.githubusercontent.com/100763026/210084862-7164a90b-a423-400d-8ebb-741fe6c7e0a2.png) **Premium Oculopter** | None |
-| ![atprk_roxmolrarepic](https://user-images.githubusercontent.com/100763026/210083932-50f691d2-bb27-4932-bcd5-c4150117f9c2.png) **Shapeless Roxmol** | None |
-| ![atprk_sapphaserarepic](https://user-images.githubusercontent.com/100763026/210084872-13788254-0062-42ec-a484-a45716f9cb01.png) **Shapeless Sapphase** | None |
-| ![atprk_shruberserkrarepic](https://user-images.githubusercontent.com/100763026/210083651-a03774c8-bf4c-44d9-b3a5-3612c233b14a.png) **Ice Shruberserk** | ![ice](https://user-images.githubusercontent.com/100763026/204157112-0344ce53-f468-409d-8a06-ae87fef47104.png) Ice |
-| ![atprk_hungertrictusrarepic](https://user-images.githubusercontent.com/100763026/210084261-f1e54ca1-be74-45c1-bccf-e52a03d10049.png) **Electric Trictooth** | ![electric](https://user-images.githubusercontent.com/100763026/204157093-9e5a6fb7-b67e-457c-b15e-ae1a19d79046.png) Electricity |
-| ![atprk_xenoproberarepic](https://user-images.githubusercontent.com/100763026/210084852-9e6f59a7-20f3-4139-b0ff-f3407d408f96.png) **Fire Xenoprobe** | ![fire](https://user-images.githubusercontent.com/100763026/204157108-47490dc8-378e-4039-b469-17b539dba8ea.png) Fire |
+| Name | Element | ID |
+| ------------- | ------------- | ------------- |
+| ![atprk_algeistrare](https://github.com/AngryTurret/K-Rakoth-Mod/assets/100763026/b8d8f3ae-467a-4dc2-bab8-80b2aa8b8892) **Electric Algeist** | ![electric](https://user-images.githubusercontent.com/100763026/204157093-9e5a6fb7-b67e-457c-b15e-ae1a19d79046.png) Electricity | atprk_algeistrare |
+| ![atprk_ambryorarepic](https://user-images.githubusercontent.com/100763026/210084310-bd5eb44a-ec14-49e8-ac56-07614fce6d65.png) **Poison Ambryo** | ![poison](https://user-images.githubusercontent.com/100763026/204157116-cdf21972-e76d-430e-a897-360a7f52f561.png) Poison | atprk_ambryorare |
+| ![atprk_andronerarepic](https://user-images.githubusercontent.com/100763026/210084836-92fe4260-a6c4-4e2c-83d2-9a62ce297689.png) **Premium Androne** | None | atprk_andronerare |
+| ![atprk_clamiarare](https://github.com/AngryTurret/K-Rakoth-Mod/assets/100763026/c0a4930c-05b4-4d65-b88e-baf7622f17c8) **Ice Clamia** | ![ice](https://user-images.githubusercontent.com/100763026/204157112-0344ce53-f468-409d-8a06-ae87fef47104.png) Ice | atprk_clamiarare |
+| ![atprk_crawleechrare](https://github.com/AngryTurret/K-Rakoth-Mod/assets/100763026/233a3564-43ff-40b4-874b-657574ef169a) **Poison Crawleech** | ![poison](https://user-images.githubusercontent.com/100763026/204157116-cdf21972-e76d-430e-a897-360a7f52f561.png) Poison | atprk_crawleechrare |
+| ![atprk_duodungrare](https://github.com/AngryTurret/K-Rakoth-Mod/assets/100763026/76a02028-203b-46c3-bb04-beb2c81cf9d0) **Poison Duodung** | ![poison](https://user-images.githubusercontent.com/100763026/204157116-cdf21972-e76d-430e-a897-360a7f52f561.png) Poison | atprk_duodungrare |
+| ![atprk_oculopterrarepic](https://user-images.githubusercontent.com/100763026/210084862-7164a90b-a423-400d-8ebb-741fe6c7e0a2.png) **Premium Oculopter** | None | atprk_oculopterrare |
+| ![atprk_roxmolrarepic](https://user-images.githubusercontent.com/100763026/210083932-50f691d2-bb27-4932-bcd5-c4150117f9c2.png) **Shapeless Roxmol** | None | atprk_roxmolrare |
+| ![atprk_sapphaserarepic](https://user-images.githubusercontent.com/100763026/210084872-13788254-0062-42ec-a484-a45716f9cb01.png) **Shapeless Sapphase** | None | atprk_sapphaserare |
+| ![atprk_shruberserkrarepic](https://user-images.githubusercontent.com/100763026/210083651-a03774c8-bf4c-44d9-b3a5-3612c233b14a.png) **Ice Shruberserk** | ![ice](https://user-images.githubusercontent.com/100763026/204157112-0344ce53-f468-409d-8a06-ae87fef47104.png) Ice | atprk_shruberserkrare |
+| ![atprk_hungertrictusrarepic](https://user-images.githubusercontent.com/100763026/210084261-f1e54ca1-be74-45c1-bccf-e52a03d10049.png) **Electric Trictooth** | ![electric](https://user-images.githubusercontent.com/100763026/204157093-9e5a6fb7-b67e-457c-b15e-ae1a19d79046.png) Electricity | atprk_hungertrictusrare |
+| ![atprk_xenoproberarepic](https://user-images.githubusercontent.com/100763026/210084852-9e6f59a7-20f3-4139-b0ff-f3407d408f96.png) **Fire Xenoprobe** | ![fire](https://user-images.githubusercontent.com/100763026/204157108-47490dc8-378e-4039-b469-17b539dba8ea.png) Fire | atprk_xenoproberare |
 
 # Non-Capturable Monsters
 These monsters cannot be captured and are often limited to specific dungeons or biomes.
