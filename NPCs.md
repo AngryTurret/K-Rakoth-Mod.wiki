@@ -5,7 +5,7 @@ Outlaws are hostile NPCs who show up during randomly generated NPC quests and mu
 
 | Name | Race | Amount |
 | ------------- | ------------- | ------------- |
-| **Alien Invader** | Ayylien | Group |
+| **Alien Invader** | [Ayylien](https://github.com/AngryTurret/K-Rakoth-Mod/wiki/Ayyliens) | Group |
 | **Devout Knight** | ![glitch](https://user-images.githubusercontent.com/100763026/204140413-d0b2e0c1-b784-4b43-be11-37435d1039d0.png) Glitch | Group |
 | **Devout Diver** | ![glitch](https://user-images.githubusercontent.com/100763026/204140413-d0b2e0c1-b784-4b43-be11-37435d1039d0.png) Glitch | Group |
 | **Eldritch Cultist** | ![glitch](https://user-images.githubusercontent.com/100763026/204140413-d0b2e0c1-b784-4b43-be11-37435d1039d0.png) Glitch | Group |
