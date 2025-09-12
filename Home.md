@@ -34,7 +34,7 @@ This mod also introduces many new mini-biomes, monsters, furniture sets, collect
   * ![atprk_krakothmantisdroneaf](https://github.com/user-attachments/assets/33116412-a084-45fd-a2ba-602da01a27a1) Action Figures
   * ![atprk_fishingshallowone](https://user-images.githubusercontent.com/100763026/230614981-9a192190-8ecd-4483-b896-e80c7cb676dc.png) [Fish](https://github.com/AngryTurret/K-Rakoth-Mod/wiki/Monsters#fish)
   * ![atprk_fenronfossil1icon](https://user-images.githubusercontent.com/100763026/204130239-db25cb0d-9414-40e3-a784-3943fd2fdb87.png)
-Fossils
+[Fossils](https://github.com/AngryTurret/K-Rakoth-Mod/wiki/Fossils)
   * ![atprk_venusbite](https://user-images.githubusercontent.com/100763026/204130228-4d5825dd-d4c8-43cd-8e64-39b6fc9f83f6.png) Food
 
 ### Lore
@@ -43,7 +43,7 @@ Fossils
   * Fenrons
   * Nooliths
   * Annelisks
-  * Ayyliens
+  * [Ayyliens](https://github.com/AngryTurret/K-Rakoth-Mod/wiki/Ayyliens)
 
 ### Miscellaneous
 * [Compatibility](https://github.com/AngryTurret/K-Rakoth-Mod/wiki/Compatibility)
