@@ -25,7 +25,7 @@ The K'Rakoth Mod has native compatibility with the following mods:
 * **DigitalCraftingMegapatch** - adds the K'Rakoth mod support to the DigitalCrafting mod.
 * **Frackin' Stations Interface** - applies the new interface to the K'Rakoth crafting stations.
 * **Grassland Planet** - adds a new planet pin that can be bought from the Star Cartographer.
-* **Historical Armor and Clothes - NPC Distribution**- adds more clothing options to the Devouts and other Glitch NPCs.
+* **Historical Armor and Clothes - NPC Distribution** - adds more clothing options to the Devouts and other Glitch NPCs.
 * **Miniknog Armor** - changes both the Area 48 pilots' armor and the Praetor Mech sprites.
 * **Modded Legendary Tooltips** - adds enhanced tooltips to the mod's unique weapons.
 * **Novakid Codices** - the new Novakid codex is moved to the Novakid codex tab.
