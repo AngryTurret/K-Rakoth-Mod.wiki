@@ -2,13 +2,15 @@ The **Nooliths** are one of the extinct non-playable races introduced by the K'R
 
 They were different from most sapient species in that their bodies were composed entirely of dense crystals that hosted their consciousness. As long as said crystals were at least partially intact, their memories and personality could be preserved indefinitely, making them biologically immortal. A typical crystalline vessel of a Noolith takes on the appearance of a humanoid figure with sharp angles and one prominent eye, but other forms are theoretically possible as well.
 
+Their associated relic is the <img width="16" height="16" alt="atprk_noolithtalkingfullicon" src="https://github.com/user-attachments/assets/4f73d00d-3f57-4da3-8ac2-da8a601de1cd" /> Imperfect Vessel. It can be crafted from <img width="16" height="16" alt="atprk_noolithshard0" src="https://github.com/user-attachments/assets/51289d02-314d-4e12-bd5c-2a633702310f" /> Dormant Shards at the ![atprk_reconstructiontableicon](https://github.com/AngryTurret/K-Rakoth-Mod/assets/100763026/4b573dc8-9a8f-4465-b3b2-5928be40abcf) Reconstruction Table and traded for the <img width="16" height="16" alt="atprk_relicpacknoolith" src="https://github.com/user-attachments/assets/39c7e9c1-4428-4a8f-8032-d2a8916326d1" /> Crystal Pack. 
+
 # Encounters
 While there are no proper Noolith NPCs to speak of, the player can find many of their abandoned structures across the universe.
 
 ### Dungeons
 Remains of Noolith architecture can be seen in the Glaciovolcanic mini-biome of ![tundra](https://user-images.githubusercontent.com/100763026/204137539-21eea8d4-e78d-4031-a7a7-5982ee3101eb.png) Tundra planets. These pillar-like structures are formed from natural stone and minerals, often decorated with smooth crystal slabs. Similar structures can be also found in the Noolith Birthplace underground mini-biome on most habitable planets.
 
-Sometimes ![moon](https://github.com/user-attachments/assets/6a0203e0-30cd-4159-9690-a6d84b62d08f) Lunar and ![atprk_chthonianmoon](https://github.com/AngryTurret/K-Rakoth-Mod/assets/100763026/4280bab3-e876-4f87-b27b-6a74ee3faa20) Chthonian planets feature short obsidian pillars with sealed Erchius Crystals.
+Sometimes ![moon](https://github.com/user-attachments/assets/6a0203e0-30cd-4159-9690-a6d84b62d08f) Lunar and ![atprk_chthonianmoon](https://github.com/AngryTurret/K-Rakoth-Mod/assets/100763026/4280bab3-e876-4f87-b27b-6a74ee3faa20) Chthonian planets feature short obsidian pillars with sealed Erchius Crystals. Their exact purpose is unknown, but the presence of <img width="16" height="16" alt="atprk_shapelesschesticon" src="https://github.com/user-attachments/assets/bfe47bbf-1273-4105-bb68-3793e51e69dd" /> Shapeless Chests filled with Noolith-themed loot suggests that the pillars were somehow utilized by the ancient Nooliths.
 
 # Trivia
 * Originally the Nooliths were conceptualized as a playable race of underground dwellers, whose settlements could be entered from the surface and extended deep into the caves. Although this concept never saw development, eventually the Nooliths were included in the K'Rakoth mod as an NPC race.
