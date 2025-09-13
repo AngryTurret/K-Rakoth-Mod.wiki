@@ -1,4 +1,4 @@
-The **K'Rakoths** are an extinct (and therefore non-playable) race introduced by the K'Rakoth mod, as well as its hallmark lore element.
+![atprk_krakothdungeon](https://user-images.githubusercontent.com/100763026/204138168-5d9fe123-8d48-4615-9046-d5a5d7b339b8.png) The **K'Rakoths** are an extinct (and therefore non-playable) race introduced by the K'Rakoth mod, as well as its hallmark lore element.
 
 K'Rakoths formed one of the elder galactic civilizations that co-existed alongside the Ancients. They can be described as large aquatic mollusks with multiple tentacles for limbs and monocular vision. They also had soft fins stretching from their foreheads to upper backs. Interestingly, some of their clothing resembled naturally grown shells.
 
