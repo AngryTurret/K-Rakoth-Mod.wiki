@@ -2,6 +2,7 @@ Since the K'Rakoth Mod does not alter nor add any code-heavy mechanics, it is co
 
 # Known Compatibility Issues
 * **(Fixed) Aetherium Engine** - previously caused crashes upon landing on Ashy planets and getting close to certain microdungeons.
+* **Starburst Rework** - possible issues with Boiling planet terrain generation, most commonly encountered on larger planets.
 
 # Built-In Support
 The K'Rakoth Mod has native compatibility with the following mods:
@@ -18,6 +19,7 @@ The K'Rakoth Mod has native compatibility with the following mods:
 * **unseal trading crates** - integration for this mod's method of crate unpacking as well as allowing for it to use the K'Rakoth Mod's crates.
 
 ### Built-In Support in Other Mods
+* **A.E.O.N.A. (Archive Network Assistant)** - changes the K'Rakoth mod's SAIL dialog.
 * **Armor Augments Reborn** - the Chthonic armor set is supported by this mod.
 * **Better Logs** - adds new radiotrophic wood variants.
 * **Corporate Expansion** - General Munitions Co. military bases spawn on Ashy planets.
