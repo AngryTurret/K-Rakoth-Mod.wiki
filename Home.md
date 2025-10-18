@@ -41,8 +41,8 @@ This mod also introduces many new mini-biomes, monsters, furniture sets, collect
 * Races
   * ![atprk_krakothdungeon](https://user-images.githubusercontent.com/100763026/204138168-5d9fe123-8d48-4615-9046-d5a5d7b339b8.png) [K'Rakoths](https://github.com/AngryTurret/K-Rakoth-Mod/wiki/K'Rakoths)
   * Fenrons
-  * Nooliths
-  * Annelisks
+  * [Nooliths](https://github.com/AngryTurret/K-Rakoth-Mod/wiki/Nooliths)
+  * [Annelisks](https://github.com/AngryTurret/K-Rakoth-Mod/wiki/Annelisks)
   * [Ayyliens](https://github.com/AngryTurret/K-Rakoth-Mod/wiki/Ayyliens)
 
 ### Miscellaneous
