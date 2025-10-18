@@ -21,6 +21,7 @@ These biomes start spawning below the surface level of a planet.
 | **Chthonian Underground** | ![atprk_chthonianmoon](https://github.com/AngryTurret/K-Rakoth-Mod/assets/100763026/4280bab3-e876-4f87-b27b-6a74ee3faa20) Chthonian | Subsurface, Shallow |
 | **Chthonian Caves** | ![atprk_chthonianmoon](https://github.com/AngryTurret/K-Rakoth-Mod/assets/100763026/4280bab3-e876-4f87-b27b-6a74ee3faa20) Chthonian | Middle |
 | **Chthonian Depths** | ![atprk_chthonianmoon](https://github.com/AngryTurret/K-Rakoth-Mod/assets/100763026/4280bab3-e876-4f87-b27b-6a74ee3faa20) Chthonian | Deep |
+| **Chthonian Core** | ![atprk_chthonianmoon](https://github.com/AngryTurret/K-Rakoth-Mod/assets/100763026/4280bab3-e876-4f87-b27b-6a74ee3faa20) Chthonian | Core |
 
 ### Orbital Biomes
 Boiling planets feature two unique orbital biomes. Both of them have a chance to replace the vanilla Asteroid biome.
