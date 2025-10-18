@@ -3,7 +3,7 @@ The K'Rakoth mod adds a few dungeons.
 # Terrestrial Dungeons
 These dungeons spawn on the surface of various planets.
 
-| Name | Most likely to spawn on | Race | ID |
+| Name | Common planet type | Race | ID |
 | ------------- | ------------- | ------------- | ------------- |
 | ![atprk_glitchdevouttower](https://user-images.githubusercontent.com/100763026/204138131-b8eb3d6e-aeb9-45a4-bb1f-df8edeb34323.png) **Glitch Devout Tower** | ![atprk_ashworld](https://user-images.githubusercontent.com/100763026/204137301-9cba173c-a1c7-43cd-a194-3a2310096e61.png) Ashy, ![volcanic](https://user-images.githubusercontent.com/100763026/204137354-4d40844a-ad1a-4f21-ab71-ffb742f1f82f.png) Volcanic | ![glitch](https://user-images.githubusercontent.com/100763026/204138242-75abead2-725e-4bc3-a353-09fcff974a49.png) Glitch | atprk_glitchdevouttower |
 | ![atprk_krakothdungeon](https://user-images.githubusercontent.com/100763026/204138168-5d9fe123-8d48-4615-9046-d5a5d7b339b8.png) **Underwater Ruins** | ![ocean](https://user-images.githubusercontent.com/100763026/204137453-b9b23fe8-64ee-4e37-8674-dd7ee23884c3.png) Oceanic, ![atprk_boilingocean](https://user-images.githubusercontent.com/100763026/204137307-0a982f2b-67a0-4f7d-ac11-cb7dafd8690b.png) Boiling | ![atprk_krakothdungeon](https://user-images.githubusercontent.com/100763026/204138168-5d9fe123-8d48-4615-9046-d5a5d7b339b8.png) K'Rakoth | atprk_krakothoceanruins |
@@ -19,10 +19,10 @@ These dungeons can spawn anywhere in space. They can only be entered using a pla
 | Name | Type | Race | ID |
 | ------------- | ------------- | ------------- | ------------- |
 | ![atprk_relicseekership](https://user-images.githubusercontent.com/100763026/204137902-62d63afc-48bb-4f8d-a749-c91527eab777.png) **Relic Seeker Ship** | ![npcship](https://user-images.githubusercontent.com/100763026/204137871-2676184e-ef71-48d4-a8b7-d0313b8346ff.png) Friendly NPC Ship | ![novakid](https://user-images.githubusercontent.com/100763026/204138429-9bb39e04-8835-4f8a-9ecc-f6b9188a9def.png) Novakid | atprk_relicseekership |
-| ![atprk_4drift](https://user-images.githubusercontent.com/100763026/204137918-cfa234f7-c954-4f1a-97b0-f47e3f1137a4.png) **Dimensional Tunnel** (upcoming) | ![anomaly](https://user-images.githubusercontent.com/100763026/204138085-91de7373-0005-4e69-8eec-a198c418493e.png) Space Encounter | ![atprk_krakothdungeon](https://user-images.githubusercontent.com/100763026/204138168-5d9fe123-8d48-4615-9046-d5a5d7b339b8.png) K'Rakoth | N/A |
-| ![npcship](https://user-images.githubusercontent.com/100763026/204137871-2676184e-ef71-48d4-a8b7-d0313b8346ff.png) **Glitch Devout Ship** (upcoming) | ![npcship](https://user-images.githubusercontent.com/100763026/204137871-2676184e-ef71-48d4-a8b7-d0313b8346ff.png) Hostile NPC Ship | ![glitch](https://user-images.githubusercontent.com/100763026/204138242-75abead2-725e-4bc3-a353-09fcff974a49.png) Glitch | N/A |
+| ![atprk_4drift](https://user-images.githubusercontent.com/100763026/204137918-cfa234f7-c954-4f1a-97b0-f47e3f1137a4.png) **Dimensional Tunnel** (upcoming) | ![anomaly](https://user-images.githubusercontent.com/100763026/204138085-91de7373-0005-4e69-8eec-a198c418493e.png) Space Encounter | ![atprk_krakothdungeon](https://user-images.githubusercontent.com/100763026/204138168-5d9fe123-8d48-4615-9046-d5a5d7b339b8.png) K'Rakoth | atprk_4drift |
+| ![npcship](https://user-images.githubusercontent.com/100763026/204137871-2676184e-ef71-48d4-a8b7-d0313b8346ff.png) **Glitch Devout Ship** (upcoming) | ![npcship](https://user-images.githubusercontent.com/100763026/204137871-2676184e-ef71-48d4-a8b7-d0313b8346ff.png) Hostile NPC Ship | ![glitch](https://user-images.githubusercontent.com/100763026/204138242-75abead2-725e-4bc3-a353-09fcff974a49.png) Glitch | atprk_devoutship |
 
-Additionally, the mod adds 6 new ![anomaly](https://user-images.githubusercontent.com/100763026/204138085-91de7373-0005-4e69-8eec-a198c418493e.png) anomalies.
+Additionally, the mod adds 7 new ![anomaly](https://user-images.githubusercontent.com/100763026/204138085-91de7373-0005-4e69-8eec-a198c418493e.png) anomalies.
 
 # Miscellaneous
 These dungeons spawn as separate instance worlds and can only be entered under certain conditions.
