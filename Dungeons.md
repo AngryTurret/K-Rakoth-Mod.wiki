@@ -1,7 +1,7 @@
 The K'Rakoth mod adds a few dungeons.
 
 # Terrestrial Dungeons
-These dungeons spawn on the surface of various planets.
+These dungeons spawn on the surface of various [planets](https://github.com/AngryTurret/K-Rakoth-Mod/wiki/Planets).
 
 | Name | Common planet type | Race | ID |
 | ------------- | ------------- | ------------- | ------------- |
