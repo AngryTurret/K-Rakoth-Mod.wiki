@@ -18,5 +18,5 @@ An Ayylien Guard tenant can be summoned by placing a Colony Deed in a room with 
 # Trivia
 * Ayyliens are heavily based on the Greys and assorted alien visitor folklore, including cattle abduction and UFO sightings. In the earlier versions of the mod, they used to wear gray Creepling masks, making the connection even more obvious.
 * Their species name is a portmanteau of the word _alien_ and the phrase _ayy lmao_, a humorous way of referring to images of aliens.
-* Internally to the game code, the Ayylien NPCs are not a true race but rather Humans wearing hazmat suits and cow-like masks. Starting with the 1.5 update, this will no longer be the case.
+* Prior to the 1.5 update, internally to the game code, the Ayylien NPCs were not a true race but rather Humans wearing hazmat suits and cow-like masks.
 * Ayyliens are one of the races that do not have a corresponding fossil.
