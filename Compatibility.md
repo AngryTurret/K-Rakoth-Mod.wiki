@@ -8,11 +8,10 @@ Since the K'Rakoth Mod does not alter nor add any code-heavy mechanics, it is co
 # Built-In Support
 The K'Rakoth Mod has native compatibility with the following mods:
 * **Enhanced Storage** - various containers from the K'Rakoth Mod gain extended functionality introduced in Enhanced Storage.
-* **Galactic Almanach (upcoming 1.5 feature)** - all naturally spawned biomes will get a name and a subtitle.
+* **Galactic Almanach** - all naturally spawned biomes get a name and a subtitle.
 * **More Planet Info** - all dungeons added by the K'Rakoth Mod are displayed with unique icons.
 * **New Printers** - relevant K'Rakoth tiles, organic items, and Ancient objects can be found in this mod's printers.
-* **nuggubs' Mega Mod** - enables the Relic Seeker Shipping Container which can be bought at the Multiverse Goods. _This will be removed in the next update._
-* **Planet Search (upcoming 1.5 feature)** - the mod's dungeons and biomes will display proper names and icons in the search menu.
+* **Planet Search** - the mod's dungeons and biomes display proper names and icons in the search menu.
 * **Prop Pack (FU/standalone versions)** - enables certain objects, such as background variants of many of the K'Rakoth Mod's doors, a new potted plant, a flag pole for the Relic Seekers, unsmashable versions of some of the K'Rakoth Mod's smashables, and even a new addition to the monstrous furniture set.
 * **Tabula Rasa** - many items from the K'Rakoth Mod can be found within the Tabula Rasa.
 * **TrueSpace** - Ashy planets spawn as either warm or hot planets while Boiling planets can only spawn as hot planets.
