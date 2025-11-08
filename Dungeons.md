@@ -30,8 +30,8 @@ These dungeons are unique locations that can be visited during missions. Since t
 | Name | Mission | Race | ID |
 | ------------- | ------------- | ------------- | ------------- |
 | **Buried Fenron Ziggurat** | Temple of Light and Darkness | Fenron | atprk_mechbotchallenge1 |
-| **Orbital Noolith Observatory (upcoming)** | Observatory in the Skies | Noolith | atprk_mechbotchallenge2 |
-| **Annelisk Mining Station (upcoming)** | Miner Inconvenience | Annelisk | atprk_mechbotchallenge3 |
+| **Orbital Noolith Observatory** (upcoming) | Observatory in the Skies | Noolith | atprk_mechbotchallenge2 |
+| **Annelisk Mining Station** (upcoming) | Miner Inconvenience | Annelisk | atprk_mechbotchallenge3 |
 | **Cryogenic Tomb** | The Cryogenic Tomb | ![atprk_krakothdungeon](https://user-images.githubusercontent.com/100763026/204138168-5d9fe123-8d48-4615-9046-d5a5d7b339b8.png) K'Rakoth | atprk_cryotombmission |
 
 # Miscellaneous
