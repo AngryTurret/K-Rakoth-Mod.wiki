@@ -1,7 +1,4 @@
-> [!WARNING]
-> This page describes content that is not yet implemented. It will become available in the upcoming updates.
-
-The K'Rakoth Mod will introduce multiple custom mech parts in the future updates.
+The K'Rakoth Mod introduces many custom mech parts.
 
 # List of Mech Parts
 ### ![tabicon_mechbody](https://github.com/user-attachments/assets/d5bf8a7f-9eea-4c0c-b770-b7a2f4e85dba) Bodies
