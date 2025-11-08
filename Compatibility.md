@@ -8,6 +8,7 @@ Since the K'Rakoth Mod does not alter nor add any code-heavy mechanics, it is co
 # Built-In Support
 The K'Rakoth Mod has native compatibility with the following mods:
 * **Enhanced Storage** - various containers from the K'Rakoth Mod gain extended functionality introduced in Enhanced Storage.
+* **Foodie's Furniture (FU/standalone versions)** - food items from the K'Rakoth Mod can be crafted into decorative objects.
 * **Galactic Almanach** - all naturally spawned biomes get a name and a subtitle.
 * **More Planet Info** - all dungeons added by the K'Rakoth Mod are displayed with unique icons.
 * **New Printers** - relevant K'Rakoth tiles, organic items, and Ancient objects can be found in this mod's printers.
