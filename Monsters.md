@@ -69,6 +69,20 @@ Space monsters are exclusive to space encounters and mech-specific challenges. I
 | ![atprk_infinitemazepsiloi](https://github.com/AngryTurret/K-Rakoth-Mod/assets/100763026/baeff6e1-e989-4fd6-8a8c-fb857c974b6a) **Maze Psiloi** | Infinity Maze dungeon | ![essence](https://github.com/AngryTurret/K-Rakoth-Mod/assets/100763026/be9146c4-0bf2-4b39-9214-7be2ca34b4ee) Ancient Essence, ![ancientblock](https://github.com/AngryTurret/K-Rakoth-Mod/assets/100763026/ea47e1c6-003f-49e8-965b-b760f98a21a5) Ancient Blocks, ![atprk_ancientshards](https://github.com/AngryTurret/K-Rakoth-Mod/assets/100763026/c829e91c-f5bb-4141-bfb8-18be86bb6a37) Ancient Shards | atprk_infinitemazepsiloi |
 | <img width="37" height="27" alt="atprk_silicrowpic" src="https://github.com/user-attachments/assets/b789baeb-0783-462b-b02a-fc59180810b2" /> **Silicrow** (upcoming) | Randy's Challenge | ![crystal](https://user-images.githubusercontent.com/100763026/204158172-3a60fedd-9af2-415b-bbd5-2ed1ad17b0b4.png) Crystal, ![hardenedcarapace](https://user-images.githubusercontent.com/100763026/204158039-2daca357-1e93-4c30-a159-5e689f494a03.png) Hardened Carapace, <img width="16" height="16" alt="atprk_noolithshard0" src="https://github.com/user-attachments/assets/51289d02-314d-4e12-bd5c-2a633702310f" /> Dormant Shard | atprk_silicrow |
 
+# Bosses
+The mod currently adds a single boss. Since it is tied to the Cryogenic Tomb mission, the information about it will be contained under a spoiler tab.
+
+### Cryogenic Tomb Boss
+<details> 
+  <summary> SPOILER WARNING! Click here to see the boss </summary>
+
+| Boss ID | Battle theme | Drop | Minions |
+| ------------- | ------------- | ------------- | ------------- |
+| atprk_computerboss (main body), atprk_computerbossprojector (energy cells) | Scorian Flow | Hyperpixels, Figurine | Minor Eldrones |
+
+<img width="20" height="20" alt="atprk_computerbossicon" src="https://github.com/user-attachments/assets/cda63054-28f2-4f36-af3c-1b6c33796363" /> The Stasis Keeper is the final obstacle of the Cryogenic Tomb mission. It is an advanced security system programmed by K'Rakoths to guard and maintain the cryogenic facility while its creators remain safely preserved inside stasis pods. Its behavior is similar to Big Ape: its main terminal is indestructible, instead the player needs to target four energy cells that orbit it. Destroying each energy cell triggers a new phase, altering the Stasis Keeper's attack pattern.
+</details>
+
 # Fish
 Fish are a harmless monster type that spawn in liquids. Boiling planets feature 10 new fish species.
 
