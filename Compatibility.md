@@ -37,7 +37,6 @@ The K'Rakoth Mod has native compatibility with the following mods:
 ### NPC Interactions
 The Relic Seeker NPCs recognize multiple modded races and have a chance to comment on them. These races include:
 * Various versions of playable Penguins
-* Avikan and Centensian (Elithian Races Mod)
 * NostOS (The NostOS Race)
 * Indix (Arsenalbound - Indix Race Pack)
 * Angel (The Angels of Starbound)
@@ -54,12 +53,13 @@ The Relic Seeker NPCs recognize multiple modded races and have a chance to comme
 * Sheye (Pandora's Box)
 * Elunite (Elunite Race)
 
-Note: even though some Frackin' Universe and Arcana races also receive unique dialog options, those are limited to the respective patches.
+Note: even though some Frackin' Universe, Arcana and Elithian Races Mod races also receive unique dialog options, those are limited to the respective patches.
 
 # Mods with Integration Patches
 While technically optional, these patches provide better experience when playing with both the K'Rakoth Mod and one (or several) of the following mods:
 * **[Arcana Patch](https://steamcommunity.com/sharedfiles/filedetails/?id=2607069863)**
 * **[Craftable Microformers Patch](https://steamcommunity.com/sharedfiles/filedetails/?id=2998465051)**
+* **[Elithian Races Mod Patch](https://steamcommunity.com/sharedfiles/filedetails/?id=3607022174)**
 * **[Extended Story Patch](https://steamcommunity.com/sharedfiles/filedetails/?id=2828324239)**
 * **[Frackin' Universe Addon](https://steamcommunity.com/sharedfiles/filedetails/?id=2605267672)**
 * **[Many Tabs Patch](https://steamcommunity.com/sharedfiles/filedetails/?id=2864852527) (by jss2a98aj)** - adds a separate tab for translated K'Rakoth codex entries.
