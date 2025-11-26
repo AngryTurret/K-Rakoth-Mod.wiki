@@ -1,7 +1,7 @@
 Since the K'Rakoth Mod does not alter nor add any code-heavy mechanics, it is compatible with the majority of other mods. In case some severe incompatibilities are discovered, they will be listed on this page as soon as possible.
 
 # Known Compatibility Issues
-* **(Fixed) Aetherium Engine** - previously caused crashes upon landing on Ashy planets and getting close to certain microdungeons.
+* **IKNingen Integrated** - causes crashes due to duplicate asset issues.
 * **Starbound Side Stories Reborn** - causes crashes on startup, likely due to changes to planetary dungeon generation.
 * **Starburst Rework** - possible issues with Boiling planet terrain generation, most commonly encountered on larger planets.
 
