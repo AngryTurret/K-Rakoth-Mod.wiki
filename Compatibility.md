@@ -2,8 +2,8 @@ Since the K'Rakoth Mod does not alter nor add any code-heavy mechanics, it is co
 
 # Known Compatibility Issues
 * **IKNingen Integrated** - causes crashes due to duplicate asset issues.
-* **Starburst Rework** - possible issues with Boiling planet terrain generation, most commonly encountered on large planets.
 * **Starbound Side Stories Reborn** - causes crashes on startup, likely due to changes to planetary dungeon generation.
+* **Starburst Rework** - possible issues with Boiling planet terrain generation, most commonly encountered on large planets.
 
 # Built-In Support
 The K'Rakoth Mod has native compatibility with the following mods:
