@@ -2,8 +2,8 @@ Since the K'Rakoth Mod does not alter nor add any code-heavy mechanics, it is co
 
 # Known Compatibility Issues
 * **IKNingen Integrated** - causes crashes due to duplicate asset issues.
+* **Starburst Rework** - possible issues with Boiling planet terrain generation, most commonly encountered on large planets.
 * **Starbound Side Stories Reborn** - causes crashes on startup, likely due to changes to planetary dungeon generation.
-* **Starburst Rework** - possible issues with Boiling planet terrain generation, most commonly encountered on larger planets.
 
 # Built-In Support
 The K'Rakoth Mod has native compatibility with the following mods:
@@ -33,6 +33,7 @@ The K'Rakoth Mod has native compatibility with the following mods:
 * **Modded Legendary Tooltips** - adds enhanced tooltips to the mod's unique weapons.
 * **Novakid Codices** - the new Novakid codex is moved to the Novakid codex tab.
 * **Relics of Revengence - Solus Song** - the mod's dungeon can spawn on Ashy planets.
+* **Universal Wardrobe** - adds more clothing options to assorted NPCs.
 
 ### NPC Interactions
 The Relic Seeker NPCs recognize multiple modded races and have a chance to comment on them. These races include:
@@ -60,6 +61,7 @@ While technically optional, these patches provide better experience when playing
 * **[Arcana Patch](https://steamcommunity.com/sharedfiles/filedetails/?id=2607069863)**
 * **[Craftable Microformers Patch](https://steamcommunity.com/sharedfiles/filedetails/?id=2998465051)**
 * **[Elithian Races Mod Patch](https://steamcommunity.com/sharedfiles/filedetails/?id=3607022174)**
+* **[Emi's Fabulous Fishatorium Patch](https://steamcommunity.com/sharedfiles/filedetails/?id=3633401822) (by Bug)**
 * **[Extended Story Patch](https://steamcommunity.com/sharedfiles/filedetails/?id=2828324239)**
 * **[Frackin' Universe Addon](https://steamcommunity.com/sharedfiles/filedetails/?id=2605267672)**
 * **[Many Tabs Patch](https://steamcommunity.com/sharedfiles/filedetails/?id=2864852527) (by jss2a98aj)** - adds a separate tab for translated K'Rakoth codex entries.
