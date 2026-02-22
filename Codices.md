@@ -11,6 +11,7 @@ The K'Rakoth mod adds multiple new codex entries.
 | Name | Found in |
 | ------------- | ------------- |
 | ![atprk_glitchdevoutattackcodex](https://github.com/AngryTurret/K-Rakoth-Mod/assets/100763026/351fc8b4-c1cb-429c-bb0c-8c05af5af96d) **Abandoned Leviathan** | Cold Embrace mission |
+| ![atprk_glitchtraitorcodex](https://user-images.githubusercontent.com/100763026/204371351-5a00622d-1e03-4ef3-8fb1-cb0ed03716f0.png) **From the Tinkerer Team** | Cold Embrace mission |
 | ![atprk_glitchservantcodex](https://user-images.githubusercontent.com/100763026/204371281-5fd17d96-f828-43f4-bcf7-8b0ac32f329d.png) **Lords of the Cosmos** | Glitch Devout Tower dungeon |
 | ![atprk_glitchnoolithcodex](https://user-images.githubusercontent.com/100763026/204371226-6752a75d-db7e-4a3d-9fdc-489b4aca904f.png) **Tale of the Crystals** | Glaciovolcanic mini-biome |
 | ![atprk_glitchtraitorcodex](https://user-images.githubusercontent.com/100763026/204371351-5a00622d-1e03-4ef3-8fb1-cb0ed03716f0.png) **They Will Never Come Back** | Glitch Devout Tower dungeon |
