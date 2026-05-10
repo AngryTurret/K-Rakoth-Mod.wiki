@@ -69,6 +69,14 @@ Space monsters are exclusive to space encounters and mech-specific challenges. I
 | ![atprk_infinitemazepsiloi](https://github.com/AngryTurret/K-Rakoth-Mod/assets/100763026/baeff6e1-e989-4fd6-8a8c-fb857c974b6a) **Maze Psiloi** | Infinity Maze dungeon | ![essence](https://github.com/AngryTurret/K-Rakoth-Mod/assets/100763026/be9146c4-0bf2-4b39-9214-7be2ca34b4ee) Ancient Essence, ![ancientblock](https://github.com/AngryTurret/K-Rakoth-Mod/assets/100763026/ea47e1c6-003f-49e8-965b-b760f98a21a5) Ancient Blocks, ![atprk_ancientshards](https://github.com/AngryTurret/K-Rakoth-Mod/assets/100763026/c829e91c-f5bb-4141-bfb8-18be86bb6a37) Ancient Shards | atprk_infinitemazepsiloi |
 | <img width="37" height="27" alt="atprk_silicrowpic" src="https://github.com/user-attachments/assets/b789baeb-0783-462b-b02a-fc59180810b2" /> **Silicrow** (upcoming) | Randy's Challenge | ![crystal](https://user-images.githubusercontent.com/100763026/204158172-3a60fedd-9af2-415b-bbd5-2ed1ad17b0b4.png) Crystal, ![hardenedcarapace](https://user-images.githubusercontent.com/100763026/204158039-2daca357-1e93-4c30-a159-5e689f494a03.png) Hardened Carapace, <img width="16" height="16" alt="atprk_noolithshard0" src="https://github.com/user-attachments/assets/51289d02-314d-4e12-bd5c-2a633702310f" /> Dormant Shard | atprk_silicrow |
 
+
+# Farm Animals
+These monsters are always friendly to the player and produce resources that can be harvested. They don't spawn naturally and must be spawned from eggs.
+
+| Name | Egg type | Drop | ID |
+| ------------- | ------------- | ------------- | ------------- |
+| <img width="54" height="45" alt="atprk_geodemoapic" src="https://github.com/user-attachments/assets/902f5a4d-a6ef-4522-8584-3d838a34f9ff" /> **Geomoa** | <img width="12" height="14" alt="atprk_geodemoaegg" src="https://github.com/user-attachments/assets/2cf590cc-7103-4e35-a7f7-856e3c81ddfd" /> Geomoa Egg | <img width="16" height="16" alt="geodeicon" src="https://github.com/user-attachments/assets/4550767c-1664-4322-b452-f1f26e0b3674" /> Geode | atprk_geodemoa, atprk_geodemoababy |
+
 # Bosses
 The mod currently adds a single boss. Since it is tied to the Cryogenic Tomb mission, the information about it will be contained under a spoiler tab.
 
