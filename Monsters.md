@@ -71,7 +71,7 @@ Space monsters are exclusive to space encounters and mech-specific challenges. I
 
 
 # Farm Animals
-These monsters are always friendly to the player and produce resources that can be harvested. They don't spawn naturally and must be spawned from eggs.
+These monsters are always friendly to the player and produce resources that can be harvested. They don't spawn naturally and must be hatched from eggs.
 
 | Name | Egg type | Drop | ID |
 | ------------- | ------------- | ------------- | ------------- |
