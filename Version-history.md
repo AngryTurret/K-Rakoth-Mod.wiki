@@ -3,7 +3,7 @@ This page lists all of the public versions of the K'Rakoth mod.
 # Public Releases
 | Version | Release date | Notable changes |
 | ------------- | ------------- | ------------- |
-| 1.5.2 | May 10th, 2026 _(The latest release)_ | Minor fixes |
+| 1.5.2 | May 10th, 2026 _(The latest release)_ | Added the Haunted status effect and Geomoa eggs, cosmetic item adjustments, minor fixes |
 | 1.5.1 | November 17th, 2025 | Minor fixes |
 | **1.5.0** | November 8th, 2025 | Introduced Dimensional Tunnels, Devout Ships and The Cryogenic Tomb mission; added Randy's first challenge and custom mech parts; reworked Reconstruction Table crafting materials, more options to use K'Rakoth codex entries |
 | 1.4.6 | November 14th, 2024 | Minor fixes |
