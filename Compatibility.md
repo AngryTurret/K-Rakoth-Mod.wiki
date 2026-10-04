@@ -39,21 +39,23 @@ The K'Rakoth Mod has native compatibility with the following mods:
 ### NPC Interactions
 The Relic Seeker NPCs recognize multiple modded races and have a chance to comment on them. These races include:
 * Various versions of playable Penguins
-* NostOS (The NostOS Race)
-* Indix (Arsenalbound - Indix Race Pack)
 * Angel (The Angels of Starbound)
-* Nebulite (The Nebulite Return)
-* Peglaci (Peglaci Rebirth)
-* Fragment of Ruin (Fragments of Ruin)
-* Shoggoth (The Shoggoth Race Mod & Friends)
 * Avali (Avali Race Mod)
-* Small Avali (SmolAvali)
-* Novali (Novali - Glowing Raptors)
-* Saturnian and Thaumoth (The Saturnians Mod)
+* Crate (Crate Race)
 * Dragon (Futara's Dragon Race)
-* Pengukin (Pengukin Race)
-* Sheye (Pandora's Box)
 * Elunite (Elunite Race)
+* Fragment of Ruin (Fragments of Ruin)
+* Indix (Arsenalbound - Indix Race Pack)
+* Nebulite (The Nebulite Return)
+* NostOS (The NostOS Race)
+* Novali (Novali - Glowing Raptors)
+* Particle of Ruin (Particle of Ruin Playable Race)
+* Peglaci (Peglaci Rebirth)
+* Pengukin (Pengukin Race)
+* Saturnian and Thaumoth (The Saturnians Mod)
+* Sheye (Pandora's Box)
+* Shoggoth (The Shoggoth Race Mod & Friends)
+* Small Avali (SmolAvali)
 
 Note: even though some Frackin' Universe, Arcana and Elithian Races Mod races also receive unique dialog options, those are limited to the respective patches.
 
