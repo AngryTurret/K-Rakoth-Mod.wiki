@@ -3,7 +3,8 @@ This page lists all of the public versions of the K'Rakoth mod.
 # Public Releases
 | Version | Release date | Notable changes |
 | ------------- | ------------- | ------------- |
-| 1.5.4 | October 11th, 2026 _(The latest release)_ | Fixed the Extradimensional Crate script |
+| 1.5.5 | October 17th, 2026 _(The latest release)_ | Minor fixes |
+| 1.5.4 | October 11th, 2026 | Fixed the Extradimensional Crate script |
 | 1.5.3 | September 17th, 2026 | Anniversary celebration and new Relic Seeker content; Extradimensional Crates can be linked together |
 | 1.5.2 | May 10th, 2026 | Added the Haunted status effect and Geomoa eggs, cosmetic item adjustments |
 | 1.5.1 | November 17th, 2025 | Minor fixes |
